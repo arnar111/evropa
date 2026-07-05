@@ -1,0 +1,3 @@
+# Vefurinn er forsmíðaður í vefur/ (sjá app/ fyrir frumkóða; npm run build skrifar þangað)
+[build]
+  publish = "vefur"
