@@ -1,0 +1,395 @@
+{
+  "topic": "Lagaumgjörð undanþága í ESB-rétti og fordæmin",
+  "summary": "Lagalega snýst spurningin um undanþágur í aðildarsamningi um þrennt: eðli samningsins, kenningu ESB og fordæmin. Aðildarsamningar eru hluti frumréttar ESB — þeir hafa sömu réttarstöðu og stofnsáttmálarnir og verður ekki breytt nema með samþykki allra aðildarríkja, þar með talið Íslands ef til aðildar kæmi. Ákvæði sem fest er í aðildarsamningi eða bókun við hann er því lagalega jafn traust og sáttmálarnir sjálfir. Á móti kemur opinber kenning ESB, orðuð í almennum samningsramma frá 1997 og áréttuð æ síðan: acquis-regluverkið er ekki umsemjanlegt og aðlaganir skulu vera „non-permanent … limited in time and scope“ og mega „in no way involve amendments to the rules or policies of the Union“. Framkvæmdin er blæbrigðaríkari: Finnland og Svíþjóð fengu 1994 varanlega heimild til norðurslóðastuðnings í landbúnaði (142. gr. aðildarlaganna), Álandseyjar varanlegar undanþágur um fasteignakaup og skatta, Danmörk hélt sumarhúsalöggjöf sinni (bókun 32), Svíþjóð munntóbakinu og Malta fékk bókun um fasteignakaup og 25 mílna stjórnunarsvæði sem í reynd — en innan ramma sameiginlegu fiskveiðistefnunnar — heldur erlendum skipum úti. Ekkert fordæmi er hins vegar um varanlega undanþágu frá grunnkerfi fiskveiðistefnunnar; Noregur fékk aðeins tímabundnar lausnir 1972 og 1994 og hafnaði aðild í bæði skiptin. Í viðræðum Íslands 2010–2013 var sjávarútvegskaflinn aldrei opnaður. Lögfræðilega skiptir því öllu að greina á milli varanlegrar undanþágu (Ísland stæði utan fiskveiðistefnunnar — nánast útilokað), sérlausnar (sérreglur um Ísland innan hennar, t.d. sérstakt íslenskt fiskveiðistjórnarsvæði og hlutfallslegur stöðugleiki festur í frumrétti — raunhæft en ekki sjálfgefið) og aðlögunarfrests (tímabundið — algengasta fordæmið). Hlutlæg sérstaða Íslands, staðbundnir stofnar og engin veiðireynsla ESB-ríkja innan lögsögunnar frá 1976 gera sérlausn innan kerfisins að líklegustu niðurstöðu; hversu haldbær hún yrði réðist af því hvort hún yrði fest í aðildarsamningnum sjálfum eða aðeins í afleiddum rétti.",
+  "key_facts": [
+    {
+      "fact": "Aðildarsamningar hafa sömu réttarstöðu og stofnsáttmálar ESB (frumréttur) og „ekki er hægt að breyta ákvæðum þeirra nema með samþykki allra aðildarríkja“ — svar utanríkisráðherra á Alþingi",
+      "value": "frumréttur; einróma samþykki",
+      "year": "2010",
+      "source_url": "https://www.althingi.is/altext/138/s/0869.html"
+    },
+    {
+      "fact": "Almennur samningsrammi ESB fyrir stækkunarviðræður kveður á um að aðlögunarráðstafanir séu „non-permanent … limited in time and scope“ og megi „in no way involve amendments to the rules or policies of the Union“",
+      "value": "engar varanlegar undanþágur skv. kenningunni",
+      "year": "1997",
+      "source_url": "https://www.europarl.europa.eu/enlargement/cu/agreements/pdf/101297c_en.pdf"
+    },
+    {
+      "fact": "142. gr. aðildarlaganna frá 1994 heimilar Finnlandi og Svíþjóð „long-term national aids“ við landbúnað norðan 62. breiddargráðu — ákvæðið er án tímamarka og fest í frumrétti",
+      "value": "varanlegur heimskautalandbúnaðarstuðningur",
+      "year": "1994",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:11994N142"
+    },
+    {
+      "fact": "Bókun 2 við aðildarlögin 1994 veitir Álandseyjum varanlegar undanþágur um fasteignakaup, staðfesturétt (hembygdsrätt) og stöðu utan skattasvæðis ESB — ekkert sólarlagsákvæði er í bókuninni",
+      "value": "varanleg sérstaða Álandseyja",
+      "year": "1994",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:11994N/PRO/02"
+    },
+    {
+      "fact": "25 mílna fiskveiðistjórnunarsvæði Möltu var fest með reglugerð ráðsins nr. 813/2004; veiðar innan þess takmarkast að mestu við báta undir 12 metrum og reglurnar gilda jafnt um öll ESB-skip — sérlausn innan fiskveiðistefnunnar, ekki undanþága frá henni",
+      "value": "25 sjómílna stjórnunarsvæði",
+      "year": "2004",
+      "source_url": "https://www.legislation.gov.uk/eur/2004/813/2004-05-01"
+    },
+    {
+      "fact": "Bókun 32 við sáttmálana (frá Maastricht 1992): „Denmark may maintain the existing legislation on the acquisition of second homes“ — enn í fullu gildi",
+      "value": "varanleg sumarhúsaundanþága Danmerkur",
+      "year": "1992",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E/PRO/32"
+    },
+    {
+      "fact": "Noregur fékk 1994 aðeins tímabundnar lausnir í sjávarútvegi (m.a. stjórn veiða norðan 62°N í samstarfi við framkvæmdastjórnina til 30. júní 1998 og þriggja ára takmörkun á eignarhaldi útlendinga í fiskiskipum); þjóðin hafnaði aðild 28. nóvember 1994",
+      "value": "52,2% á móti, 47,8% með",
+      "year": "1994",
+      "source_url": "https://eur-lex.europa.eu/eli/treaty/acc_1994/sign/eng"
+    },
+    {
+      "fact": "Í aðildarviðræðum Íslands 2010–2013 voru 27 af 35 samningsköflum opnaðir og 11 lokað til bráðabirgða — en sjávarútvegskaflinn (13. kafli) var aldrei opnaður því ESB lauk aldrei umfjöllun um rýniskýrslu kaflans",
+      "value": "27 kaflar opnaðir, 11 lokað; 13. kafli aldrei opnaður",
+      "year": "2013",
+      "source_url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782591/EPRS_BRI(2026)782591_EN.pdf"
+    },
+    {
+      "fact": "Skýrsla Hagfræðistofnunar HÍ um stöðu viðræðnanna (febrúar 2014), eins og Evrópuþingið endursagði hana: í sjávarútvegi og landbúnaði „no permanent derogations have ever been agreed“",
+      "value": "engin fordæmi um varanlegar undanþágur í sjávarútvegi",
+      "year": "2014",
+      "source_url": "https://www.europarl.europa.eu/RegData/etudes/briefing_note/join/2014/522331/EXPO-AFET_SP(2014)522331_EN.pdf"
+    },
+    {
+      "fact": "Þjóðaratkvæðagreiðsla um hvort taka skuli upp aðildarviðræður að nýju fer fram 29. ágúst 2026; hlutfallslegur stöðugleiki byggist á veiðireynslu áranna 1973–1978 og engin ESB-þjóð hefur veiðireynslu innan 200 mílna lögsögu Íslands síðan 1976",
+      "value": "29. ágúst 2026",
+      "year": "2026",
+      "source_url": "https://en.wikipedia.org/wiki/2026_Icelandic_European_Union_membership_negotiations_referendum"
+    }
+  ],
+  "pros": [
+    "Fordæmi um varanlegar undanþágur og sérlausnir í frumrétti eru staðreynd: 142. gr. aðildarlaganna 1994 (heimskautalandbúnaður), bókun 2 um Álandseyjar, bókun 32 um dönsk sumarhús, bókun 6 um fasteignakaup á Möltu, munntóbak Svía og 349. gr. TFEU um ystu svæðin. Einu sinni fest í aðildarsamningi verður slíku ákvæði ekki breytt nema með samþykki allra aðildarríkja — þar með talið Íslands.",
+    "Hlutlæg sérstaða Íslands er sterkari en nokkurs fyrri umsóknarríkis: efnahagslögsagan (760.000 km²) liggur hvergi að lögsögu ESB-ríkis, meginhluti stofnanna er staðbundinn og engin ESB-þjóð hefur veiðireynslu innan lögsögunnar frá 1976. Reglan um hlutfallslegan stöðugleika myndi því úthluta Íslandi nánast öllum aflaheimildum úr staðbundnum stofnum.",
+    "Malta-fordæmið sýnir að innan sameiginlegu fiskveiðistefnunnar má hanna svæðisbundið stjórnkerfi (25 mílna verndarsvæði) sem í reynd heldur erlendum skipum úti án þess að kallast undanþága. Sambærileg lausn — að skilgreina íslensku lögsöguna sem sérstakt fiskveiðistjórnarsvæði — var opinbert samningsmarkmið Íslands 2010–2013 og hefur aldrei verið hafnað formlega af ESB, enda komust viðræðurnar aldrei svo langt.",
+    "Pólitískt samhengi 2026 er Íslandi hagfelldara en 2009: stækkun er aftur forgangsmál ESB, velvilji ríkir í Brussel að sögn sendiherra Íslands og fv. aðalsamningamanns, og reynslan úr viðræðunum 2010–2013 auk EES-aðildar þýðir að stór hluti regluverksins er þegar innleiddur.",
+    "Í viðræðunum 2010–2013 samþykkti ESB að sérlausnir sem Ísland nýtur þegar í EES yrðu ræddar efnislega í aðildarviðræðunum, og utanríkisráðherra fullyrðir nú að viðmælendur í Brussel segi opinskátt að hægt sé að finna varanlegar sérlausnir sem taki mið af sérstöðu Íslands."
+  ],
+  "cons": [
+    "Opinber kenning ESB er skýr og hefur haldist óbreytt frá 1997: acquis-regluverkið er ekki umsemjanlegt og aðlaganir skulu vera „non-permanent … limited in time and scope“ og mega „in no way involve amendments to the rules or policies of the Union“. Varanleg undanþága frá grunnkerfi fiskveiðistefnunnar færi gegn þessari grundvallarafstöðu.",
+    "Ekkert fordæmi er um að nýtt aðildarríki hafi fengið varanlega undanþágu frá einkavaldi ESB yfir verndun lífauðlinda hafsins eða grunnskipulagi sameiginlegu fiskveiðistefnunnar (3. gr. TFEU). Fordæmin um varanlegar undanþágur varða öll smá og afmörkuð svið — sumarhús, munntóbak, örsamfélög eins og Áland og Möltu.",
+    "Noregur, margfalt stærra fiskveiðiríki en Ísland, fór tvívegis fram á varanlegar sérlausnir í sjávarútvegi og fékk í bæði skiptin (1972 og 1994) aðeins tímabundnar aðlögunarráðstafanir — sem var meðal meginástæðna þess að Norðmenn höfnuðu aðild í þjóðaratkvæðagreiðslum.",
+    "Reglan um hlutfallslegan stöðugleika, helsta vörn Íslands innan kerfisins, er aðeins í afleiddum rétti (reglugerð ráðsins) og getur ráðið breytt henni með auknum meirihluta — nema hún yrði sérstaklega fest í aðildarsamningi Íslands. Formlegt ákvörðunarvald um leyfilegan heildarafla færðist til ráðherraráðsins í Brussel.",
+    "Sjávarútvegskaflinn var aldrei opnaður í viðræðunum 2010–2013 og ESB lauk ekki einu sinni rýniskýrslu um hann á tæpum þremur árum — vísbending um hve viðkvæmt og þungt málið er innan sambandsins, m.a. vegna andstöðu ríkja með úthafsflota.",
+    "Sérlausn innan fiskveiðistefnunnar væri háð þróun ESB-réttar og lögsögu ESB-dómstólsins, eins og fuglaveiðimál Möltu (C-76/08) sýndi — pólitísk fyrirheit í aðildarferli tryggja ekki niðurstöðu fyrir dómstólnum ef lausnin er ekki skýrt orðuð í frumrétti."
+  ],
+  "quotes": [
+    {
+      "person": "Þorgerður Katrín Gunnarsdóttir",
+      "role": "utanríkisráðherra",
+      "quote": "Við erum í gríðarlega sterkri stöðu til að fara í aðildarviðræður við Evrópusambandið nú. […] það er hægt að finna varanlegar sérlausnir sem taka mið af sérstöðu Íslands.",
+      "stance": "med",
+      "date": "2026-07-03",
+      "source_url": "https://www.dv.is/eyjan/2026/07/03/thorgerdur-katrin-gunnarsdottir-thad-er-svo-sannarlega-haegt-ad-fa-varanlegar"
+    },
+    {
+      "person": "Magnús Árni Skjöld Magnússon",
+      "role": "prófessor í stjórnmálafræði við Háskólann á Bifröst og formaður Evrópuhreyfingarinnar",
+      "quote": "Allir aðildarsamningar eru sérstakir í þeim efnum og hafa allir sömu stöðu og sáttmálarnir sjálfir. […] Það er ekkert sem segir að það sé ekki hægt að finna framtíðarlausn fyrir sjávarútveg.",
+      "stance": "med",
+      "date": "2026-01-12",
+      "source_url": "https://www.dv.is/eyjan/2026/01/12/magnus-arni-skjold-magnusson-rangt-ad-segja-engar-undanthagur-bodi-oll-adildarriki-hafa-fengid-varanlegar-serlausnir-um-sina-grundvallarhagsmuni/"
+    },
+    {
+      "person": "Stefán Haukur Jóhannesson",
+      "role": "sendiherra Íslands í Brussel, aðalsamningamaður Íslands 2009–2013",
+      "quote": "[þýtt] Það var rökrétt að semja um sérlausn fyrir Ísland. […] Staða Íslands er sterkari en hún var fyrir rúmum áratug.",
+      "stance": "hlutlaus",
+      "date": "2026-06-09",
+      "source_url": "https://www.nordiskpost.com/2026/06/09/iceland-eu-fisheries-may-shape-renewed-accession-talks/"
+    },
+    {
+      "person": "Torben Foss",
+      "role": "fv. ráðuneytisstjóri í norska sjávarútvegsráðuneytinu og samningamaður Noregs um EES og ESB-aðild 1994",
+      "quote": "Flestir þeir stofnar sem veitt er úr við Ísland eru að fullu eða svo gott sem að fullu á forræði Íslands.",
+      "stance": "med",
+      "date": "2026-07-02",
+      "source_url": "https://www.dv.is/eyjan/2026/07/02/fyrrum-samningamadur-noregs-vid-esb-thad-liggur-fyrir-ad-island-mun-fa-varanlegar"
+    },
+    {
+      "person": "Össur Skarphéðinsson",
+      "role": "þáverandi utanríkisráðherra (svar við fyrirspurn á Alþingi)",
+      "quote": "Mörkin á milli undanþágu annars vegar og sérlausnar hins vegar eru ekki skýr. […] Ekki er mikið um varanlegar undanþágur frá löggjöf sambandsins.",
+      "stance": "med",
+      "date": "2010",
+      "source_url": "https://www.althingi.is/altext/138/s/0869.html"
+    },
+    {
+      "person": "Guðlaugur Þór Þórðarson",
+      "role": "þingmaður Sjálfstæðisflokksins, fv. utanríkisráðherra",
+      "quote": "Þetta er ekki dæmi um það að þegar menn sækja um aðild að Evrópusambandinu þá geti þeir fengið varanlegar undanþágur.",
+      "stance": "gegn",
+      "date": "2026-01-22",
+      "source_url": "https://www.althingi.is/altext/raeda/157/rad20260122T161900.html"
+    },
+    {
+      "person": "Erna Bjarnadóttir",
+      "role": "hagfræðingur",
+      "quote": "Lagalega séð er þetta aðlögun innan ramma sameiginlegrar sjávarútvegsstefnu, ekki varanleg undanþága frá henni. […] Slíkar undanþágur eru því aðeins varanlegar að þær séu festar í grunnlöggjöf sambandsins.",
+      "stance": "gegn",
+      "date": "2026-03-28",
+      "source_url": "https://huni.is/index.php?cid=22702&pid=58"
+    },
+    {
+      "person": "Hreinn Loftsson",
+      "role": "hæstaréttarlögmaður, greinarhöfundur á Innherja/Vísi",
+      "quote": "Aðildarríkin geta ekki rekið sjálfstæða fiskveiðistefnu utan ramma CFP né sett einhliða reglur sem stangast á við sameiginlegar reglur sambandsins.",
+      "stance": "gegn",
+      "date": "2026-05-06",
+      "source_url": "https://www.visir.is/g/20262878783d/yfirstjorn-fiskveida-faeri-til-esb"
+    }
+  ],
+  "cases": [
+    {
+      "country": "Finnland og Svíþjóð",
+      "year": "1994",
+      "what": "Varanleg heimild til norðurslóðastuðnings í landbúnaði (142. gr. aðildarlaganna)",
+      "detail": "Framkvæmdastjórnin skal heimila „long-term national aids“ til að viðhalda landbúnaði norðan 62. breiddargráðu og á aðliggjandi svæðum með sambærilegt veðurfar. Ekkert tímamark er í ákvæðinu; það er fest í frumrétti. Stuðningurinn má þó ekki auka framleiðslu eða heildarstuðning umfram viðmiðunartímabil fyrir aðild — dæmi um varanlega sérlausn INNAN sameiginlegu landbúnaðarstefnunnar.",
+      "permanent": "varanlegt",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:11994N142"
+    },
+    {
+      "country": "Finnland (Álandseyjar)",
+      "year": "1994",
+      "what": "Bókun 2 um Álandseyjar: varanleg sérstaða um fasteignakaup, staðfesturétt og skatta",
+      "detail": "Heimilt að viðhalda takmörkunum á rétti þeirra sem ekki hafa hembygdsrätt (héraðsborgararétt) til að kaupa fasteignir og stofna fyrirtæki; eyjarnar standa utan virðisauka- og vörugjaldssvæðis ESB („third territory“). Ekkert sólarlagsákvæði — breytingar krefjast tillögu framkvæmdastjórnar og samþykkis ráðsins.",
+      "permanent": "varanlegt",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:11994N/PRO/02"
+    },
+    {
+      "country": "Svíþjóð",
+      "year": "1994",
+      "what": "Varanleg undanþága frá banni ESB við sölu munntóbaks (snus)",
+      "detail": "Fest í aðildarlögunum 1994; Svíþjóð má áfram leyfa sölu munntóbaks innanlands þrátt fyrir ESB-bann. Eitt skýrasta dæmið um varanlega undanþágu frá tiltekinni ESB-réttarreglu í aðildarsamningi, en varðar afmarkaða vöru, ekki heilt stefnusvið.",
+      "permanent": "varanlegt",
+      "source_url": "https://www.althingi.is/altext/138/s/0869.html"
+    },
+    {
+      "country": "Danmörk",
+      "year": "1992",
+      "what": "Sumarhúsabókunin (nú bókun 32): Danmörk má viðhalda löggjöf um kaup á annarri fasteign",
+      "detail": "„Denmark may maintain the existing legislation on the acquisition of second homes.“ Kom inn með Maastricht-sáttmálanum 1992 (ekki aðildarsamningi) en sýnir að varanleg frávik frá fjórfrelsinu eru möguleg í frumrétti. Enn í fullu gildi (SESB C 202/317, 2016).",
+      "permanent": "varanlegt",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E/PRO/32"
+    },
+    {
+      "country": "Danmörk",
+      "year": "1992",
+      "what": "Undanþágur frá evru og varnarmálasamstarfi (Edinborgarsamkomulagið, nú bókun 22)",
+      "detail": "Fengust með sáttmálabreytingu eftir að Danir höfnuðu Maastricht 1992 — ekki í aðildarsamningi. Evruundanþágan gildir enn (Danir höfnuðu evru í þjóðaratkvæðagreiðslu 2000); varnarmálaundanþágan var afnumin eftir þjóðaratkvæðagreiðslu í júní 2022. Sýnir að opt-out krefst í reynd sáttmálabreytingar og samþykkis allra ríkja.",
+      "permanent": "varanlegt",
+      "source_url": "https://www.althingi.is/altext/138/s/0869.html"
+    },
+    {
+      "country": "Malta",
+      "year": "2003",
+      "what": "25 sjómílna fiskveiðistjórnunarsvæði umhverfis Möltu",
+      "detail": "Samið um í aðildarviðræðunum og fest með reglugerð ráðsins (EB) nr. 813/2004 (síðar 26. gr. Miðjarðarhafsreglugerðarinnar 1967/2006). Lagalega er þetta VERNDARSVÆÐI innan sameiginlegu fiskveiðistefnunnar sem gildir jafnt um öll ESB-skip: veiðar takmarkast að mestu við báta undir 12 metrum — sem í reynd útilokar flesta erlenda flota þar sem maltneski flotinn er nær allur undir þeim mörkum. Sérlausn í afleiddum rétti, ekki undanþága frá stefnunni.",
+      "permanent": "annað",
+      "source_url": "https://www.legislation.gov.uk/eur/2004/813/2004-05-01"
+    },
+    {
+      "country": "Malta",
+      "year": "2003",
+      "what": "Bókun 6: varanleg heimild til að takmarka kaup útlendinga á annarri fasteign",
+      "detail": "Malta má viðhalda reglum um leyfisskyldu við kaup ESB-borgara sem ekki hafa búið á Möltu í fimm ár á fasteign til orlofsnota. Fest í frumrétti með aðildarsamningnum, án tímamarka.",
+      "permanent": "varanlegt",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12003T/PRO/06"
+    },
+    {
+      "country": "Malta",
+      "year": "2003",
+      "what": "Vorveiðar á fuglum (turtildúfa og kornhæna) — engin varanleg undanþága fékkst",
+      "detail": "Malta fékk enga undanþágu frá fuglatilskipuninni í aðildarsamningnum heldur studdist eftir aðild við almenna undanþáguheimild 9. gr. tilskipunarinnar. ESB-dómstóllinn dæmdi Möltu brotlega 2009 (mál C-76/08) og veiðarnar hafa síðan sætt ströngum skilyrðum og stöðvunum. Víti til varnaðar um „sérlausnir“ sem ekki eru festar í frumrétti.",
+      "permanent": "hafnað",
+      "source_url": "https://www.evropuvefur.is/svar.php?id=61513"
+    },
+    {
+      "country": "Portúgal og Spánn (Asóreyjar, Madeira, Kanaríeyjar o.fl.)",
+      "year": "1986",
+      "what": "Varanleg sérstaða ystu svæðanna (nú 349. gr. TFEU)",
+      "detail": "Sáttmálarnir sjálfir heimila ráðinu að setja „sértækar ráðstafanir“ fyrir ystu svæðin vegna fjarlægðar, eyjastöðu og efnahagslegrar viðkvæmni — m.a. í sjávarútvegi, ríkisstyrkjum og skattamálum. Varanlegur, frumréttarbundinn sveigjanleiki sem Torben Foss hefur bent á að hafi m.a. verið nýttur um úthlutun aflaheimilda við Kanaríeyjar og Madeira.",
+      "permanent": "varanlegt",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E349"
+    },
+    {
+      "country": "Noregur",
+      "year": "1972",
+      "what": "Aðeins tímabundnar lausnir í sjávarútvegi — þjóðin hafnaði aðild",
+      "detail": "Í aðildarsamningnum 1972 fékk Noregur aðeins tímabundnar aðlögunarráðstafanir í sjávarútvegi (m.a. um veiðar innan 12 mílna) en enga varanlega undanþágu frá jafnaðaraðgangsreglunni. Óánægja sjávarbyggða og bænda réð miklu um að 53,5% höfnuðu aðild í þjóðaratkvæðagreiðslu í september 1972.",
+      "permanent": "tímabundið",
+      "source_url": "https://en.wikipedia.org/wiki/1972_Norwegian_European_Communities_membership_referendum"
+    },
+    {
+      "country": "Noregur",
+      "year": "1994",
+      "what": "Aftur aðeins tímabundnar lausnir í sjávarútvegi — þjóðin hafnaði aðild öðru sinni",
+      "detail": "Aðildarlögin 1994 veittu Noregi eingöngu aðlögunarfresti: stjórn veiða norðan 62°N í nánu samstarfi við framkvæmdastjórnina til 30. júní 1998, tímabundnar kvóta- og aðgangsreglur fyrir norsk skip og þriggja ára heimild til að viðhalda takmörkunum á eignarhaldi útlendinga í norskum fiskiskipum. Engin varanleg undanþága frá sameiginlegu fiskveiðistefnunni. Þjóðaratkvæðagreiðsla 28. nóvember 1994: 52,2% á móti.",
+      "permanent": "tímabundið",
+      "source_url": "https://eur-lex.europa.eu/eli/treaty/acc_1994/sign/eng"
+    },
+    {
+      "country": "Ísland",
+      "year": "2010–2013",
+      "what": "Sjávarútvegskaflinn var aldrei opnaður; samningsmarkmiðið um sérstakt fiskveiðistjórnarsvæði var aldrei prófað",
+      "detail": "Ísland lagði fram þá stefnu í almennri afstöðu sinni 27. júlí 2010 að skilgreina mætti íslensku efnahagslögsöguna „sem sérstakt stjórnunarsvæði þar sem íslensk stjórnvöld bæru áfram ábyrgð á fiskveiðistjórnun“ og að hlutfallslegur stöðugleiki yrði varinn. ESB lauk aldrei rýniskýrslu um 13. kafla og kaflinn var aldrei opnaður áður en viðræðurnar voru settar á ís 2013. Á niðurstöðuna reyndi því aldrei.",
+      "permanent": "annað",
+      "source_url": "https://www.government.is/media/utanrikisraduneyti-media/media/esb/27072010-Iceland-statement.pdf"
+    }
+  ],
+  "critical_claims": [
+    "Í almennum samningsramma ESB fyrir stækkunarviðræður (1997) segir orðrétt að viðtaka regluverksins geti „exceptionally“ leitt til „non-permanent transitional measures … limited in time and scope“ sem „can in no way involve amendments to the rules or policies of the Union“ — þetta er lagalega viðmiðið sem allar aðildarviðræður, þ.m.t. við Ísland 2010–2013, hafa byggt á.",
+    "Varanlegar sérlausnir í frumrétti eru engu að síður til í aðildarsamningum: 142. gr. aðildarlaganna 1994 heimilar Finnlandi og Svíþjóð „long-term national aids“ norðan 62. breiddargráðu án tímamarka og bókun 2 um Álandseyjar hefur ekkert sólarlagsákvæði — hvort tveggja verður aðeins afnumið með samþykki allra aðildarríkja. Ekkert slíkt fordæmi er þó til um grunnkerfi sameiginlegu fiskveiðistefnunnar."
+  ],
+  "sources": [
+    {
+      "title": "General Position of the Government of Iceland — Ministerial meeting opening the Intergovernmental Conference on the Accession of Iceland to the EU",
+      "url": "https://www.government.is/media/utanrikisraduneyti-media/media/esb/27072010-Iceland-statement.pdf",
+      "publisher": "Utanríkisráðuneytið",
+      "year": "2010"
+    },
+    {
+      "title": "Svar utanríkisráðherra við fyrirspurn um undanþágur frá reglum Evrópusambandsins (þskj. 869, 138. löggjafarþing)",
+      "url": "https://www.althingi.is/altext/138/s/0869.html",
+      "publisher": "Alþingi",
+      "year": "2010"
+    },
+    {
+      "title": "The general negotiating framework (Annex, Luxembourg European Council preparations)",
+      "url": "https://www.europarl.europa.eu/enlargement/cu/agreements/pdf/101297c_en.pdf",
+      "publisher": "Evrópuþingið / ráð ESB",
+      "year": "1997"
+    },
+    {
+      "title": "Act of Accession 1994, Article 142 (norðurslóðastuðningur)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:11994N142",
+      "publisher": "EUR-Lex",
+      "year": "1994"
+    },
+    {
+      "title": "Act of Accession 1994, Protocol No 2 on the Åland islands",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:11994N/PRO/02",
+      "publisher": "EUR-Lex",
+      "year": "1994"
+    },
+    {
+      "title": "Treaty of Accession 1994 (Austurríki, Finnland, Svíþjóð, Noregur)",
+      "url": "https://eur-lex.europa.eu/eli/treaty/acc_1994/sign/eng",
+      "publisher": "EUR-Lex",
+      "year": "1994"
+    },
+    {
+      "title": "Protocol (No 32) on the acquisition of property in Denmark",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E/PRO/32",
+      "publisher": "EUR-Lex",
+      "year": "2016"
+    },
+    {
+      "title": "Council Regulation (EC) No 813/2004 amending Regulation (EC) No 1626/94 as regards certain conservation measures relating to waters around Malta",
+      "url": "https://www.legislation.gov.uk/eur/2004/813/2004-05-01",
+      "publisher": "legislation.gov.uk (EUR-Lex endurbirting)",
+      "year": "2004"
+    },
+    {
+      "title": "Treaty of Accession 2003, Protocol No 6 on the acquisition of secondary residences in Malta",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12003T/PRO/06",
+      "publisher": "EUR-Lex",
+      "year": "2003"
+    },
+    {
+      "title": "Article 349 TFEU (ystu svæði ESB)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E349",
+      "publisher": "EUR-Lex",
+      "year": "2016"
+    },
+    {
+      "title": "EU-Iceland relations (EPRS Briefing PE 782.591, Gabija Leclerc)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782591/EPRS_BRI(2026)782591_EN.pdf",
+      "publisher": "European Parliamentary Research Service",
+      "year": "2026"
+    },
+    {
+      "title": "Iceland: On the verge of withdrawing its EU accession application? (EXPO-AFET briefing)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/briefing_note/join/2014/522331/EXPO-AFET_SP(2014)522331_EN.pdf",
+      "publisher": "Evrópuþingið, DG EXPO",
+      "year": "2014"
+    },
+    {
+      "title": "Aðildarviðræður Íslands og ESB — Framvinda og staða",
+      "url": "https://www.stjornarradid.is/media/utanrikisraduneyti-media/media/Skyrslur/Skyrsla-um-samningavidraedur-Islands-um-adild-ad-Evropusambandinu.pdf",
+      "publisher": "Utanríkisráðuneytið",
+      "year": "2013"
+    },
+    {
+      "title": "Hversu mikið af heimilaðri veiði á ári hverju fengju togarar ESB að veiða í íslenskri landhelgi gengi Ísland í Evrópusambandið? (Þorvarður Kjerulf Sigurjónsson)",
+      "url": "https://www.evropuvefur.is/svar.php?id=60197",
+      "publisher": "Evrópuvefurinn, Háskóla Íslands",
+      "year": "2013"
+    },
+    {
+      "title": "Hvernig er staðið að því að veita heimild til veiða á tiltekinni friðaðri fuglategund í ákveðnu ríki?",
+      "url": "https://www.evropuvefur.is/svar.php?id=61513",
+      "publisher": "Evrópuvefurinn, Háskóla Íslands",
+      "year": "2012"
+    },
+    {
+      "title": "Magnús Árni Skjöld Magnússon: Rangt að segja engar undanþágur í boði – öll aðildarríki hafa fengið varanlegar sérlausnir um sína grundvallarhagsmuni",
+      "url": "https://www.dv.is/eyjan/2026/01/12/magnus-arni-skjold-magnusson-rangt-ad-segja-engar-undanthagur-bodi-oll-adildarriki-hafa-fengid-varanlegar-serlausnir-um-sina-grundvallarhagsmuni/",
+      "publisher": "DV/Eyjan",
+      "year": "2026"
+    },
+    {
+      "title": "Þorgerður Katrín Gunnarsdóttir: Það er svo sannarlega hægt að fá varanlegar sérlausnir um okkar helstu hagsmuni",
+      "url": "https://www.dv.is/eyjan/2026/07/03/thorgerdur-katrin-gunnarsdottir-thad-er-svo-sannarlega-haegt-ad-fa-varanlegar",
+      "publisher": "DV/Eyjan",
+      "year": "2026"
+    },
+    {
+      "title": "Fyrrum samningamaður Noregs við ESB: Það liggur fyrir að Ísland mun fá varanlegar undanþágur frá sameiginlegu fiskveiðistefnu ESB (Torben Foss)",
+      "url": "https://www.dv.is/eyjan/2026/07/02/fyrrum-samningamadur-noregs-vid-esb-thad-liggur-fyrir-ad-island-mun-fa-varanlegar",
+      "publisher": "DV/Eyjan",
+      "year": "2026"
+    },
+    {
+      "title": "Iceland's EU fisheries problem may have a way out (Stefán Haukur Jóhannesson)",
+      "url": "https://www.nordiskpost.com/2026/06/09/iceland-eu-fisheries-may-shape-renewed-accession-talks/",
+      "publisher": "NordiskPost",
+      "year": "2026"
+    },
+    {
+      "title": "Yfirstjórn fiskveiða færi til ESB (Hreinn Loftsson)",
+      "url": "https://www.visir.is/g/20262878783d/yfirstjorn-fiskveida-faeri-til-esb",
+      "publisher": "Vísir/Innherji",
+      "year": "2026"
+    },
+    {
+      "title": "Hvað gerðist með „sérlausn“ Írlands? (Erna Bjarnadóttir)",
+      "url": "https://huni.is/index.php?cid=22702&pid=58",
+      "publisher": "Húnahornið",
+      "year": "2026"
+    },
+    {
+      "title": "Landbúnaður og ESB: Sérlausnir eru ekki undanþágur (Erna Bjarnadóttir)",
+      "url": "https://www.akureyri.net/is/umraedan/landbunadur-og-esb-serlausnir-eru-ekki-undanthagur",
+      "publisher": "Akureyri.net",
+      "year": "2026"
+    },
+    {
+      "title": "Andsvar Guðlaugs Þórs Þórðarsonar um stöðu alþjóðamála (157. löggjafarþing)",
+      "url": "https://www.althingi.is/altext/raeda/157/rad20260122T161900.html",
+      "publisher": "Alþingi",
+      "year": "2026"
+    },
+    {
+      "title": "2026 Icelandic European Union membership negotiations referendum",
+      "url": "https://en.wikipedia.org/wiki/2026_Icelandic_European_Union_membership_negotiations_referendum",
+      "publisher": "Wikipedia",
+      "year": "2026"
+    }
+  ]
+}

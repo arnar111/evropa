@@ -1,0 +1,236 @@
+{
+  "topic": "Heimilin og lífskjör",
+  "summary": "Verðlag á Íslandi er það næsthæsta í Evrópu. Samkvæmt Eurostat var verðlag einkaneyslu heimila 61,7% yfir meðaltali ESB-27 árið 2024 (aðeins Sviss var hærra) og matur og óáfengar drykkjarvörur voru 43,9% dýrari; kjöt var 72,5% og mjólkurvörur 71,7% yfir ESB-meðaltali. Samkeppniseftirlitið mat í júní 2026 að íslensk heimili greiði um 55% hærra verð fyrir matvöru en íbúar ESB og að matvælaverð hafi hækkað um 46% frá 2020 samanborið við 37% í ESB. Á móti vegur mikill kaupmáttur: einstaklingsbundin neysla á mann (AIC) var 16% yfir ESB-meðaltali 2024, sú fimmta hæsta í Evrópu, og regluleg mánaðarlaun voru að jafnaði 816 þúsund krónur árið 2025. Stærsti munurinn snýr að fjármagnskostnaði heimila. Meginvextir Seðlabankans voru hækkaðir í 7,50% í mars 2026, verðbólga mældist 5,2% í júní 2026 (2,8% á evrusvæðinu) og óverðtryggðir breytilegir íbúðalánavextir stóðu í um 9,2%, meðan ný íbúðalán á evrusvæðinu báru að meðaltali 3,48% vexti í maí 2026. Fyrir heimili með 40 milljóna króna óverðtryggt lán jafngildir þessi munur, um 5,7 prósentustig, um 2,3 milljónum króna á ári eða tæpum 190 þúsund krónum á mánuði í vaxtakostnað. Um 65% útistandandi íbúðalána heimila eru verðtryggð og verðbætur leggjast þar á höfuðstól. Evruaðild gæti fært heimilin nær evrópsku vaxtastigi og dregið úr þörf fyrir verðtryggingu, en hún fengist ekki strax við aðild: fyrst þarf ERM II og Maastricht-skilyrði, sem Ísland uppfyllir ekki í dag, og hluti vaxtamunarins skýrist af öðru en krónunni.",
+  "key_facts": [
+    {
+      "fact": "Verðlag einkaneyslu heimila (HFCE) á Íslandi var 61,7% yfir meðaltali ESB-27 árið 2024 og það næsthæsta í Evrópu á eftir Sviss (74,4% yfir meðaltali).",
+      "value": "161,7 stig (ESB27=100)",
+      "year": "2024",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table"
+    },
+    {
+      "fact": "Matur og óáfengar drykkjarvörur voru 43,9% dýrari á Íslandi en að meðaltali í ESB-27; kjöt var 72,5% dýrara og mjólk, ostar og egg 71,7% dýrari.",
+      "value": "143,9 stig (matur og drykkur, ESB27=100)",
+      "year": "2024",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table"
+    },
+    {
+      "fact": "Samkvæmt riti Samkeppniseftirlitsins um dagvöruverð greiða Íslendingar um 55% hærra verð fyrir matvöru en íbúar ESB og matvælaverð hefur hækkað um 46% frá 2020 samanborið við 37% í ESB.",
+      "value": "55% hærra matvöruverð",
+      "year": "2026",
+      "source_url": "https://www.samkeppni.is/utgafa/frettir/islendingar-greida-55-prosent-haerra-verd-fyrir-matvoru-en-ibuar-esb/"
+    },
+    {
+      "fact": "Einstaklingsbundin neysla á mann (AIC, magnvísitala) var 16% yfir ESB-meðaltali árið 2024, sú fimmta hæsta í Evrópu — kaupmáttur íslenskra heimila er því með því mesta sem gerist þrátt fyrir hátt verðlag.",
+      "value": "116 stig (ESB27=100)",
+      "year": "2024",
+      "source_url": "https://www.mbl.is/frettir/innlent/2025/06/20/einstaklingsbundin_neysla_su_fimmta_haesta_i_evropu/"
+    },
+    {
+      "fact": "Óverðtryggðir íbúðalánavextir með breytilegum vöxtum voru 9,19% hjá Arion banka og verðtryggðir breytilegir vextir 4,49% eftir stýrivaxtahækkun Seðlabankans í 7,50% 18. mars 2026.",
+      "value": "9,19% óverðtryggt / 4,49% verðtryggt",
+      "year": "2026",
+      "source_url": "https://www.visir.is/g/20262858896d/bankarnir-byrjadir-ad-haekka-vexti"
+    },
+    {
+      "fact": "Samsettur vaxtavísir Seðlabanka Evrópu fyrir ný íbúðalán heimila á evrusvæðinu var 3,48% í maí 2026 — innan við helmingur óverðtryggðra íbúðalánavaxta á Íslandi.",
+      "value": "3,48%",
+      "year": "2026",
+      "source_url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2607~f27327115e.en.html"
+    },
+    {
+      "fact": "Verðbólga á Íslandi mældist 5,2% í júní 2026 (vísitala neysluverðs) á meðan verðbólga á evrusvæðinu var 2,8% samkvæmt bráðabirgðamati Eurostat sama mánuð.",
+      "value": "5,2% vs 2,8%",
+      "year": "2026",
+      "source_url": "https://hagstofa.is/utgafur/frettasafn/verdlag/visitala-neysluverds-i-juni-2026/"
+    },
+    {
+      "fact": "Um 65% útistandandi íbúðalána heimila voru verðtryggð í ársbyrjun 2026, eftir að heimili flúðu háa óverðtryggða vexti yfir í verðtryggð lán frá 2023; verðbætur vegna verðbólgu leggjast þar á höfuðstól lánsins.",
+      "value": "um 65% verðtryggð",
+      "year": "2026",
+      "source_url": "https://www.landsbankinn.is/umraedan/efnahagsmal/meirihluti-utistandandi-ibudalana-nu-verdtryggdur"
+    },
+    {
+      "fact": "Regluleg mánaðarlaun á íslenskum vinnumarkaði voru að jafnaði 816 þúsund krónur árið 2025 og heildarlaun fullvinnandi að jafnaði 1.058 þúsund krónur á mánuði — með því hæsta í Evrópu.",
+      "value": "816 þús. kr. regluleg laun",
+      "year": "2025",
+      "source_url": "https://hagstofa.is/utgafur/frettasafn/laun-og-tekjur/dreifing-launa-a-islenskum-vinnumarkadi-2025/"
+    },
+    {
+      "fact": "Raforka og orka til heimila er einn fárra útgjaldaliða þar sem Ísland er langt undir ESB-meðaltali: verðlag raforku, gass og annars eldsneytis var 35,8% undir ESB-meðaltali árið 2024.",
+      "value": "64,2 stig (ESB27=100)",
+      "year": "2024",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table"
+    }
+  ],
+  "pros": [
+    "Evrópskt vaxtastig myndi létta greiðslubyrði verulega: ný íbúðalán á evrusvæðinu báru að meðaltali 3,48% vexti í maí 2026 á móti um 9,2% óverðtryggðum breytilegum vöxtum á Íslandi í mars 2026. Fyrir heimili með 40 m.kr. óverðtryggt lán jafngildir munurinn (um 5,7 prósentustig) um 2,3 m.kr. lægri vaxtakostnaði á ári, eða tæpum 190 þús. kr. á mánuði.",
+    "Tollar á matvæli frá ESB féllu niður við aðild og verðsamkeppni ykist. Verðmunurinn er mestur einmitt þar sem tollvernd er mest: kjöt 72,5% og mjólkurvörur 71,7% yfir ESB-meðaltali 2024 (Eurostat), og Samkeppniseftirlitið metur matvöru í heild 55% dýrari en í ESB.",
+    "Stöðugra verðlag með evru: verðbólga á Íslandi (5,2% í júní 2026) hefur ítrekað verið hærri og sveiflukenndari en á evrusvæðinu (2,8%), meðal annars vegna gengissveiflna krónunnar sem miðlast hratt í verð innfluttrar vöru.",
+    "Verðtrygging yrði að mestu óþörf í lágvaxta- og lágverðbólguumhverfi evrunnar. Um 65% útistandandi íbúðalána heimila eru verðtryggð og höfuðstóll þeirra hækkar sjálfkrafa með verðbólgu — fyrirkomulag sem þekkist varla á evrusvæðinu.",
+    "Dýpri innri markaður gæti aukið samkeppni í smásölu og bankaþjónustu; Samkeppniseftirlitið bendir á fákeppni sem hluta skýringar á háu dagvöruverði og verðhækkunum umfram nágrannalönd frá 2020 (46% á Íslandi á móti 37% í ESB)."
+  ],
+  "cons": [
+    "Evran kemur hvorki sjálfkrafa né strax með ESB-aðild: fyrst þarf tveggja ára þátttöku í ERM II og að uppfylla Maastricht-skilyrði um verðbólgu, vexti og ríkisfjármál. Með 5,2% verðbólgu og 7,5% meginvexti í mars-júní 2026 uppfyllir Ísland þau ekki í dag — ávinningur heimila af lægri vöxtum gæti tafist um mörg ár.",
+    "Vaxtamunurinn skýrist ekki eingöngu af krónunni heldur einnig af þrálátri innlendri verðbólgu, launahækkunum umfram framleiðni, fákeppni á bankamarkaði og áhættuálagi lítils hagkerfis. Aðild ein og sér tryggir ekki evrópskt vaxtastig fyrir íslensk heimili.",
+    "Með evru missti Ísland sjálfstæða peningastefnu í hagkerfi sem sveiflast ekki í takt við evrusvæðið (ferðaþjónusta, sjávarútvegur, orkusækinn iðnaður). Sameiginlegir vextir gætu orðið of lágir í íslenskri uppsveiflu og magnað húsnæðisverðbólgu, líkt og gerðist á Írlandi og Spáni fyrir 2008.",
+    "Hátt verðlag er ekki bundið við ríki utan ESB: Danmörk, ESB-ríki með gengistengingu við evru, var dýrasta land sambandsins árið 2024 með verðlag 43% yfir meðaltali. Fjarlægð, flutningskostnaður, smæð markaðar og hátt launastig halda verðlagi uppi óháð aðild.",
+    "Tollfrjáls samkeppni gæti dregið verulega saman innlenda landbúnaðarframleiðslu með áhrifum á störf, byggðir og fæðuöryggi, en óvíst er hve stór hluti verðlækkunar skilaði sér til neytenda — Samkeppniseftirlitið bendir á að fákeppni í smásölu og heildsölu og flutningskostnaður skýri einnig hátt verð.",
+    "Á stórum útgjaldaliðum heimila er litlu að ná: orkuverð til íslenskra heimila er þegar um 36% undir ESB-meðaltali (Eurostat 2024) og þar breytir aðild engu til batnaðar."
+  ],
+  "data_series": [
+    {
+      "name": "Verðlag einkaneyslu heimila á Íslandi (ESB27=100)",
+      "unit": "vísitala, ESB27=100",
+      "points": [
+        { "label": "2022", "value": 161.2 },
+        { "label": "2023", "value": 157.5 },
+        { "label": "2024", "value": 161.7 }
+      ],
+      "source": "Eurostat, prc_ppp_ind (E011 Household final consumption expenditure, PLI_EU27_2020)"
+    },
+    {
+      "name": "Verðlag matar og óáfengra drykkjarvara á Íslandi (ESB27=100)",
+      "unit": "vísitala, ESB27=100",
+      "points": [
+        { "label": "2022", "value": 142.8 },
+        { "label": "2023", "value": 140.4 },
+        { "label": "2024", "value": 143.9 }
+      ],
+      "source": "Eurostat, prc_ppp_ind (A0101 Food and non-alcoholic beverages, PLI_EU27_2020)"
+    },
+    {
+      "name": "Einstaklingsbundin neysla (AIC) á mann á Íslandi, magnvísitala (ESB27=100)",
+      "unit": "vísitala, ESB27=100",
+      "points": [
+        { "label": "2019", "value": 116 },
+        { "label": "2020", "value": 122 },
+        { "label": "2021", "value": 122 },
+        { "label": "2022", "value": 120 },
+        { "label": "2023", "value": 119 },
+        { "label": "2024", "value": 116 }
+      ],
+      "source": "Eurostat, prc_ppp_ind (A01 Actual individual consumption, VI_PPS_EU27_2020_HAB)"
+    },
+    {
+      "name": "Íbúðalánavextir 2026: Ísland og evrusvæðið",
+      "unit": "% á ári",
+      "points": [
+        { "label": "Ísland: óverðtryggðir breytilegir (Arion, mars 2026)", "value": 9.19 },
+        { "label": "Ísland: verðtryggðir breytilegir (Arion, mars 2026)", "value": 4.49 },
+        { "label": "Ísland: meginvextir Seðlabankans (mars 2026)", "value": 7.5 },
+        { "label": "Evrusvæðið: ný íbúðalán, samsettur vísir ECB (maí 2026)", "value": 3.48 }
+      ],
+      "source": "Vísir/Arion banki 20.3.2026; ECB euro area bank interest rate statistics, May 2026"
+    }
+  ],
+  "critical_claims": [
+    "Verðlag einkaneyslu heimila (HFCE) á Íslandi var 161,7 stig árið 2024 miðað við ESB27=100, þ.e. 61,7% yfir ESB-meðaltali og næsthæst í Evrópu á eftir Sviss (174,4) — Eurostat, gagnasafn prc_ppp_ind (flokkur E011, vísir PLI_EU27_2020).",
+    "Verðlag matar og óáfengra drykkjarvara á Íslandi var 143,9 stig árið 2024 (ESB27=100), þar af kjöt 172,5 og mjólk, ostar og egg 171,7 — Eurostat, gagnasafn prc_ppp_ind (flokkar A0101, A01010102, A01010104).",
+    "Samsettur vaxtavísir ECB fyrir ný íbúðalán heimila á evrusvæðinu var 3,48% í maí 2026 (ECB euro area bank interest rate statistics, birt júlí 2026), á móti 9,19% óverðtryggðum breytilegum íbúðalánavöxtum Arion banka eftir stýrivaxtahækkun Seðlabanka Íslands í 7,50% 18. mars 2026 (Vísir, 20. mars 2026)."
+  ],
+  "sources": [
+    {
+      "title": "Purchasing power parities, price level indices and real expenditures (prc_ppp_ind) — gögn sótt um API",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table",
+      "publisher": "Eurostat",
+      "year": "2025"
+    },
+    {
+      "title": "Comparative price levels of consumer goods and services — Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "publisher": "Eurostat",
+      "year": "2026"
+    },
+    {
+      "title": "Comparative price levels for food, beverages and tobacco — Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_for_food,_beverages_and_tobacco",
+      "publisher": "Eurostat",
+      "year": "2026"
+    },
+    {
+      "title": "Large variations in household material welfare in 2024",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250618-1",
+      "publisher": "Eurostat",
+      "year": "2025"
+    },
+    {
+      "title": "Euro area annual inflation down to 2.8% (flash estimate, June 2026)",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01072026-ap",
+      "publisher": "Eurostat",
+      "year": "2026"
+    },
+    {
+      "title": "Annual full-time adjusted salary in EU up 5.2% in 2024",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251112-1",
+      "publisher": "Eurostat",
+      "year": "2025"
+    },
+    {
+      "title": "Euro area bank interest rate statistics: May 2026",
+      "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2607~f27327115e.en.html",
+      "publisher": "Seðlabanki Evrópu (ECB)",
+      "year": "2026"
+    },
+    {
+      "title": "Vísitala neysluverðs í júní 2026",
+      "url": "https://hagstofa.is/utgafur/frettasafn/verdlag/visitala-neysluverds-i-juni-2026/",
+      "publisher": "Hagstofa Íslands",
+      "year": "2026"
+    },
+    {
+      "title": "Dreifing launa á íslenskum vinnumarkaði 2025",
+      "url": "https://hagstofa.is/utgafur/frettasafn/laun-og-tekjur/dreifing-launa-a-islenskum-vinnumarkadi-2025/",
+      "publisher": "Hagstofa Íslands",
+      "year": "2026"
+    },
+    {
+      "title": "Íslendingar greiða 55 prósent hærra verð fyrir matvöru en íbúar ESB",
+      "url": "https://www.samkeppni.is/utgafa/frettir/islendingar-greida-55-prosent-haerra-verd-fyrir-matvoru-en-ibuar-esb/",
+      "publisher": "Samkeppniseftirlitið",
+      "year": "2026"
+    },
+    {
+      "title": "Dagvöruverð á Íslandi: Þróun og alþjóðlegur samanburður (rit 1/2026)",
+      "url": "https://www.samkeppni.is/wp-content/uploads/2026/06/Samkeppniseftirlitid-Dagvoruverd-og-samanburdur-vid-utlond.pdf",
+      "publisher": "Samkeppniseftirlitið",
+      "year": "2026"
+    },
+    {
+      "title": "Bankarnir byrjaðir að hækka vexti",
+      "url": "https://www.visir.is/g/20262858896d/bankarnir-byrjadir-ad-haekka-vexti",
+      "publisher": "Vísir",
+      "year": "2026"
+    },
+    {
+      "title": "Breytingar á lánaumhverfi heimila",
+      "url": "https://sedlabanki.is/frettir-og-utgefid-efni/grein/breytingar-a-lanaumhverfi-heimila",
+      "publisher": "Seðlabanki Íslands",
+      "year": "2025"
+    },
+    {
+      "title": "Fjármálastöðugleiki 2026/1",
+      "url": "https://sedlabanki.is/frettir-og-utgefid-efni/grein/fjarmalastodugleiki-2026-1",
+      "publisher": "Seðlabanki Íslands",
+      "year": "2026"
+    },
+    {
+      "title": "Hagsjá: Meirihluti útistandandi íbúðalána nú verðtryggður",
+      "url": "https://www.landsbankinn.is/umraedan/efnahagsmal/meirihluti-utistandandi-ibudalana-nu-verdtryggdur",
+      "publisher": "Landsbankinn",
+      "year": "2025"
+    },
+    {
+      "title": "Verðlag á Íslandi það næsthæsta í Evrópu",
+      "url": "https://www.mbl.is/frettir/innlent/2025/06/21/verdlag_a_islandi_thad_naesthaesta_i_evropu/",
+      "publisher": "mbl.is",
+      "year": "2025"
+    },
+    {
+      "title": "Einstaklingsbundin neysla sú fimmta hæsta í Evrópu",
+      "url": "https://www.mbl.is/frettir/innlent/2025/06/20/einstaklingsbundin_neysla_su_fimmta_haesta_i_evropu/",
+      "publisher": "mbl.is",
+      "year": "2025"
+    }
+  ]
+}

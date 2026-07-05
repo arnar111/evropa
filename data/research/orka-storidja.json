@@ -1,0 +1,254 @@
+{
+  "topic": "Orka og stóriðja",
+  "summary": "Orka og stóriðja eru samofnar á Íslandi: raforkuvinnsla nam 20,2 TWh árið 2023 (áætluð 19,6 TWh árið 2024), nær eingöngu úr vatnsafli (70%) og jarðvarma (tæp 30%), og um 77% orkunnar er seld stórnotendum í langtímasamningum. Álverin þrjú (Rio Tinto í Straumsvík, Norðurál á Grundartanga og Alcoa Fjarðaál) kaupa um tvo þriðju allrar raforku. Ál og álafurðir voru fluttar út fyrir 318,2 milljarða króna árið 2025, um 34,5% af verðmæti vöruútflutnings. Ísland er þegar hluti af innri orkumarkaði ESB í gegnum EES: þriðji orkupakkinn var samþykktur á Alþingi 2019 (46 atkvæði gegn 13) með fyrirvara um að sæstrengur verði ekki lagður án samþykkis Alþingis, viðskiptakerfi ESB með losunarheimildir (ETS) gildir um álverin og með upptöku CBAM í EES-samninginn teljast EFTA-ríkin ekki þriðju ríki gagnvart kolefnisjöfnunargjaldinu sem tók gildi 1. janúar 2026 (verð vottorða 75,36 evrur á tonn CO2 á 1. ársfjórðungi 2026). Aðild myndi því breyta tiltölulega litlu efnislega á þessu sviði en færa Íslandi atkvæðisrétt við mótun orkulöggjafar og fulla aðild að ACER. Á móti vega áhyggjur af fullveldi yfir orkuauðlindum og þrýstingi á markaðstengingu við Evrópu, þótt 194. gr. sáttmálans um starfshætti ESB tryggi aðildarríkjum forræði yfir nýtingu orkuauðlinda og vali á orkugjöfum. Raforkukostnaður heimila á Íslandi er sá lægsti í Evrópu að teknu tilliti til verðlags (Eurostat 2023) en hefur hækkað um 11% umfram verðbólgu 2020–2025 vegna innlends orkuskorts — vanda sem ESB-aðild leysir ekki.",
+  "key_facts": [
+    {
+      "fact": "Útflutningsverðmæti áls og álafurða árið 2025 var 318,2 milljarðar króna, eða 34,5% af heildarverðmæti vöruútflutnings (923,2 ma.kr.).",
+      "value": "318,2 ma.kr. (34,5% vöruútflutnings)",
+      "year": "2025",
+      "source_url": "https://px.hagstofa.is/pxis/api/v1/is/Efnahagur/utanrikisverslun/1_voruvidskipti/01_voruskipti/UTA06105.px"
+    },
+    {
+      "fact": "Ál og álafurðir voru stærsti liður iðnaðarvöruútflutnings árið 2024, 33% af heildarverðmæti vöruútflutnings; iðnaðarvörur alls voru 54% útflutningsverðmætis.",
+      "value": "33% af vöruútflutningi",
+      "year": "2024",
+      "source_url": "https://www.hagstofa.is/utgafur/frettasafn/utanrikisverslun/voruvidskipti-arid-2024-lokatolur/"
+    },
+    {
+      "fact": "Útflutningstekjur áls og kísiljárns námu 370 ma.kr. árið 2023 (466 ma.kr. árið 2022); tekjur álfyrirtækjanna þriggja voru 324 ma.kr., rúmlega 17% af heildarútflutningstekjum þjóðarbúsins.",
+      "value": "370 ma.kr. (ál og kísiljárn)",
+      "year": "2023",
+      "source_url": "https://www.si.is/media/_eplica-uppsetning/Greining-SI_Idnadur-er-staersta-utflutningsgreinin-10-07-2024.pdf"
+    },
+    {
+      "fact": "Raforkuvinnsla á Íslandi var 20.244 GWh árið 2023 (70% vatnsafl, tæp 30% jarðvarmi) og áætluð 19,6 TWh árið 2024; Landsvirkjun framleiddi 14,7 TWh árið 2023.",
+      "value": "20,2 TWh",
+      "year": "2023",
+      "source_url": "https://www.stjornarradid.is/library/02-Rit--skyrslur-og-skrar/URN/Raforkusk%C3%BDrsla%202024.pdf"
+    },
+    {
+      "fact": "Um 77% framleiddrar raforku er seld stórnotendum, að mestu í langtímasamningum í erlendri mynt; álverin kaupa um tvo þriðju (64–67%) allrar raforku á Íslandi.",
+      "value": "77% til stórnotenda",
+      "year": "2025",
+      "source_url": "https://www.stjornarradid.is/library/02-Rit--skyrslur-og-skrar/URN/%C3%9Er%C3%B3un%20raforkuver%C3%B0s.pdf"
+    },
+    {
+      "fact": "Þriðji orkupakki ESB var samþykktur á Alþingi 2. september 2019 með 46 atkvæðum gegn 13, með lagalegum fyrirvara um að sæstrengur til annarra landa verði ekki lagður nema með samþykki Alþingis.",
+      "value": "46 atkvæði gegn 13",
+      "year": "2019",
+      "source_url": "https://www.mbl.is/frettir/innlent/2019/09/02/thridji_orkupakkinn_samthykktur/"
+    },
+    {
+      "fact": "Fjórði orkupakki ESB er enn til skoðunar í vinnuhópi EFTA-ríkjanna um orkumál og engin tímalína liggur fyrir um upptöku hans í EES-samninginn, samkvæmt svari utanríkisráðherra á Alþingi 2024.",
+      "value": "Í upptökuferli EES",
+      "year": "2024",
+      "source_url": "https://www.althingi.is/altext/154/s/1882.html"
+    },
+    {
+      "fact": "Íslensk álver og annar orkusækinn iðnaður falla þegar undir viðskiptakerfi ESB með losunarheimildir (ETS) í gegnum EES; frí úthlutun losunarheimilda til áliðnaðar fjarar út í þrepum 2026–2034 samhliða innleiðingu CBAM.",
+      "value": "Frí úthlutun 97,5% 2026 → 0% 2034",
+      "year": "2026",
+      "source_url": "https://uos.is/ets"
+    },
+    {
+      "fact": "Kolefnisjöfnunargjald ESB á landamærum (CBAM) tók gildi 1. janúar 2026; verð CBAM-vottorða á 1. ársfjórðungi 2026 var 75,36 evrur á tonn CO2-ígilda, og EES/EFTA-ríkin teljast ekki þriðju ríki gagnvart CBAM þegar gerðin er tekin upp í EES-samninginn.",
+      "value": "75,36 €/tCO2e",
+      "year": "2026",
+      "source_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    },
+    {
+      "fact": "Raforkukostnaður heimila á Íslandi árið 2023 var sá lægsti í Evrópu að teknu tilliti til verðlags samkvæmt samanburði á gögnum Eurostat fyrir 35 lönd; 2020–2025 hækkaði raforkukostnaður heimila þó um tæp 11% umfram verðbólgu (48% á verðlagi hvers árs).",
+      "value": "Lægsti raforkukostnaður heimila í Evrópu",
+      "year": "2023",
+      "source_url": "https://www.visir.is/g/20242628101d/laegsta-raf-orku-verd-heimila-i-evropu"
+    }
+  ],
+  "pros": [
+    "Ísland tekur nú þegar upp nær alla orkulöggjöf ESB í gegnum EES án atkvæðisréttar (orkupakkar, ETS, CBAM); með aðild fengi Ísland sæti í ráðherraráðinu og á Evrópuþinginu og fulla aðild að ACER í stað áheyrnaraðildar — áhrif á reglur sem gilda hér hvort eð er, t.d. fjórða orkupakkann sem er í upptökuferli.",
+    "Aðild eyðir töf og óvissu sem fylgir upptöku nýrra orku- og loftslagsgerða í EES-samninginn: sem aðildarríki væri álútflutningur (318 ma.kr. og 34,5% vöruútflutnings 2025) sjálfkrafa innan sameiginlegs CBAM-svæðis og ekki háður því að EES-upptaka gangi eftir í tæka tíð.",
+    "Sáttmálar ESB verja forræði ríkja yfir orkuauðlindum: samkvæmt 2. mgr. 194. gr. sáttmálans um starfshætti ESB ráða aðildarríki áfram skilyrðum fyrir nýtingu orkuauðlinda sinna, vali milli orkugjafa og samsetningu orkuframboðs, og 345. gr. ver opinbert eignarhald — Landsvirkjun gæti áfram verið alfarið í eigu ríkisins.",
+    "Frí úthlutun losunarheimilda til áliðnaðar fjarar út 2026–2034 og kolefniskostnaður stóriðju ræðst æ meir af ákvörðunum í Brussel; full aðild gæfi Íslandi formlegt atkvæðavægi til að gæta hagsmuna kolefnislítillar álframleiðslu í þeirri þróun.",
+    "Nær 100% endurnýjanleg raforkuvinnsla er samkeppnisforskot í grænni iðnstefnu ESB; aðild gæti auðveldað aðgang að fjármögnun ESB fyrir orkuskipti og innviði (t.d. Connecting Europe Facility) sem EES-ríki hafa takmarkaðan aðgang að."
+  ],
+  "cons": [
+    "Efnislega breytir aðild litlu á þessu sviði: reglur innri orkumarkaðarins, ETS og CBAM gilda þegar á Íslandi í gegnum EES — ávinningurinn af aðild er því takmarkaður á móti því valdaframsali sem henni fylgir.",
+    "Ísland missti sveigjanleika EES-leiðarinnar: við upptöku þriðja orkupakkans 2019 fékk Ísland aðlaganir vegna einangrunar raforkukerfisins og lagalegan fyrirvara um að sæstrengur verði ekki lagður án samþykkis Alþingis; sem aðildarríki þyrfti Ísland að taka orkulöggjöfina upp beint og að fullu og sérlausnir yrðu samningsatriði með óvissri niðurstöðu.",
+    "Ótti er við að aðild auki pólitískan þrýsting á samtengingu við evrópskan raforkumarkað (sæstreng) og frekari markaðsvæðingu, sem gæti fært íslenskt raforkuverð nær evrópsku verði — í dag er raforkukostnaður heimila sá lægsti í Evrópu að teknu tilliti til verðlags (Eurostat 2023) og lágt, stöðugt verð er grundvöllur samkeppnishæfni stóriðju sem kaupir um tvo þriðju raforkunnar.",
+    "Íslensk stjórnvöld hafa lýst „forræði“ og „yfirráðum yfir auðlindum“ sem ófrávíkjanlegu skilyrði aðildarsamnings; gagnrýnendur benda á að varanlegar undanþágur frá sameiginlegri stefnu ESB eru fátíðar og að túlkun dómstóls ESB og framtíðarlöggjöf geti þrengt að sérlausnum með tímanum.",
+    "Verðhækkanir á raforku 2020–2025 (heimili +11% umfram verðbólgu, dæmigert álver +25% í Bandaríkjadölum á föstu verðlagi) stafa af innlendum orkuskorti og aukinni eftirspurn — ESB-aðild leysir ekki þann vanda og evrópsk markaðstenging gæti aukið verðsveiflur fremur en dregið úr þeim."
+  ],
+  "data_series": [
+    {
+      "name": "Útflutningsverðmæti áls og álafurða",
+      "unit": "ma.kr. á verðlagi hvers árs",
+      "source": "Hagstofa Íslands, tafla UTA06105 (uppfærð maí 2026)",
+      "points": [
+        { "label": "2015", "value": 238.4 },
+        { "label": "2016", "value": 182.2 },
+        { "label": "2017", "value": 202.9 },
+        { "label": "2018", "value": 230.1 },
+        { "label": "2019", "value": 211.9 },
+        { "label": "2020", "value": 207.7 },
+        { "label": "2021", "value": 284.4 },
+        { "label": "2022", "value": 403.0 },
+        { "label": "2023", "value": 323.7 },
+        { "label": "2024", "value": 312.7 },
+        { "label": "2025", "value": 318.2 }
+      ]
+    },
+    {
+      "name": "Hlutfall áls og álafurða af verðmæti vöruútflutnings",
+      "unit": "%",
+      "source": "Reiknað úr Hagstofu Íslands, töflu UTA06105",
+      "points": [
+        { "label": "2015", "value": 37.8 },
+        { "label": "2016", "value": 33.3 },
+        { "label": "2017", "value": 38.5 },
+        { "label": "2018", "value": 37.6 },
+        { "label": "2019", "value": 32.8 },
+        { "label": "2020", "value": 32.9 },
+        { "label": "2021", "value": 36.8 },
+        { "label": "2022", "value": 39.7 },
+        { "label": "2023", "value": 34.8 },
+        { "label": "2024", "value": 33.5 },
+        { "label": "2025", "value": 34.5 }
+      ]
+    },
+    {
+      "name": "Raforkuvinnsla á Íslandi",
+      "unit": "TWh",
+      "source": "Raforkuskýrsla umhverfis-, orku- og loftslagsráðherra 2024; Raforkueftirlitið UOS-2025:21 (2024 er áætlun)",
+      "points": [
+        { "label": "2021", "value": 19.6 },
+        { "label": "2022", "value": 20.1 },
+        { "label": "2023", "value": 20.2 },
+        { "label": "2024", "value": 19.6 }
+      ]
+    },
+    {
+      "name": "Frí úthlutun losunarheimilda í ETS fyrir CBAM-geira (þ.m.t. ál)",
+      "unit": "% af fullri úthlutun (CBAM-stuðull)",
+      "source": "Tilskipun (ESB) 2023/959 / reglugerð (ESB) 2023/956; samantekt CBAM Guide",
+      "points": [
+        { "label": "2026", "value": 97.5 },
+        { "label": "2027", "value": 95.0 },
+        { "label": "2028", "value": 90.0 },
+        { "label": "2029", "value": 77.5 },
+        { "label": "2030", "value": 51.5 },
+        { "label": "2031", "value": 39.0 },
+        { "label": "2032", "value": 26.5 },
+        { "label": "2033", "value": 14.0 },
+        { "label": "2034", "value": 0.0 }
+      ]
+    }
+  ],
+  "critical_claims": [
+    "Útflutningsverðmæti áls og álafurða árið 2025 var 318,2 milljarðar króna, eða 34,5% af heildarverðmæti vöruútflutnings (923,2 ma.kr.) — Hagstofa Íslands, PX-tafla UTA06105 „Útflutningur eftir völdum vöruflokkum (Hagstofuflokkun) 1840–2025“, uppfærð 19. maí 2026.",
+    "Raforkuvinnsla á Íslandi var 20.244 GWh árið 2023 og um 77% framleiddrar raforku er seld stórnotendum í langtímasamningum — Raforkuskýrsla umhverfis-, orku- og loftslagsráðherra 2024 og skýrsla Raforkueftirlitsins „Þróun raforkukostnaðar og áhrif á notendur“ (UOS-2025:21, júní 2025).",
+    "Raforkukostnaður heimila á Íslandi árið 2023 var sá lægsti í Evrópu að teknu tilliti til verðlags, samkvæmt samanburði Landsvirkjunar á gögnum Eurostat fyrir 35 lönd — grein Landsvirkjunar á Vísi, ágúst 2024."
+  ],
+  "sources": [
+    {
+      "title": "Útflutningur eftir völdum vöruflokkum (Hagstofuflokkun) 1840–2025 (PX-tafla UTA06105)",
+      "url": "https://px.hagstofa.is/pxis/api/v1/is/Efnahagur/utanrikisverslun/1_voruvidskipti/01_voruskipti/UTA06105.px",
+      "publisher": "Hagstofa Íslands",
+      "year": "2026"
+    },
+    {
+      "title": "Vöruviðskipti árið 2024, lokatölur",
+      "url": "https://www.hagstofa.is/utgafur/frettasafn/utanrikisverslun/voruvidskipti-arid-2024-lokatolur/",
+      "publisher": "Hagstofa Íslands",
+      "year": "2025"
+    },
+    {
+      "title": "Þróun raforkukostnaðar og áhrif á notendur (UOS-2025:21)",
+      "url": "https://www.stjornarradid.is/library/02-Rit--skyrslur-og-skrar/URN/%C3%9Er%C3%B3un%20raforkuver%C3%B0s.pdf",
+      "publisher": "Raforkueftirlitið / Umhverfis- og orkustofnun",
+      "year": "2025"
+    },
+    {
+      "title": "Skýrsla umhverfis-, orku- og loftslagsráðherra um raforkumálefni (Raforkuskýrsla 2024)",
+      "url": "https://www.stjornarradid.is/library/02-Rit--skyrslur-og-skrar/URN/Raforkusk%C3%BDrsla%202024.pdf",
+      "publisher": "Umhverfis-, orku- og loftslagsráðuneytið",
+      "year": "2024"
+    },
+    {
+      "title": "Iðnaður er stærsta útflutningsgreinin (greining SI)",
+      "url": "https://www.si.is/media/_eplica-uppsetning/Greining-SI_Idnadur-er-staersta-utflutningsgreinin-10-07-2024.pdf",
+      "publisher": "Samtök iðnaðarins",
+      "year": "2024"
+    },
+    {
+      "title": "Útflutningstekjur iðnaðar drógust saman um 10%",
+      "url": "https://www.mbl.is/frettir/innlent/2024/07/10/utflutningstekjur_idnadar_drogust_saman_um_10_prose/",
+      "publisher": "mbl.is",
+      "year": "2024"
+    },
+    {
+      "title": "Lægsta raforkuverð heimila í Evrópu",
+      "url": "https://www.visir.is/g/20242628101d/laegsta-raf-orku-verd-heimila-i-evropu",
+      "publisher": "Vísir / Landsvirkjun (byggt á gögnum Eurostat)",
+      "year": "2024"
+    },
+    {
+      "title": "Þriðji orkupakkinn samþykktur",
+      "url": "https://www.mbl.is/frettir/innlent/2019/09/02/thridji_orkupakkinn_samthykktur/",
+      "publisher": "mbl.is",
+      "year": "2019"
+    },
+    {
+      "title": "Svar utanríkisráðherra við fyrirspurn um fjórða orkupakkann (þskj. 1882, 154. löggjafarþing)",
+      "url": "https://www.althingi.is/altext/154/s/1882.html",
+      "publisher": "Alþingi",
+      "year": "2024"
+    },
+    {
+      "title": "Viðskiptakerfi ESB með losunarheimildir (ETS)",
+      "url": "https://uos.is/ets",
+      "publisher": "Umhverfis- og orkustofnun",
+      "year": "2026"
+    },
+    {
+      "title": "Carbon Border Adjustment Mechanism",
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+      "publisher": "Framkvæmdastjórn ESB",
+      "year": "2026"
+    },
+    {
+      "title": "Price of CBAM certificates",
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "publisher": "Framkvæmdastjórn ESB",
+      "year": "2026"
+    },
+    {
+      "title": "European Commission publishes first CBAM certificate price",
+      "url": "https://www.fastmarkets.com/insights/european-commission-publishes-first-cbam-certificate-price/",
+      "publisher": "Fastmarkets",
+      "year": "2026"
+    },
+    {
+      "title": "EU: Commission proposes to extend CBAM scope and adopts implementing legislation",
+      "url": "https://sustainablefutures.linklaters.com/post/102me4c/eu-commission-proposes-to-extend-cbam-scope-and-adopts-implementing-legislation",
+      "publisher": "Linklaters Sustainable Futures",
+      "year": "2025"
+    },
+    {
+      "title": "EU ETS Free Allocation Phase-Out: CBAM Factor by Year 2026–2034",
+      "url": "https://cbamguide.com/carbon/free-allocation/",
+      "publisher": "CBAM Guide",
+      "year": "2026"
+    },
+    {
+      "title": "Ísland og aðildarviðræður við ESB: samningsmarkmið og hagsmunir (Albert Jónsson)",
+      "url": "https://www.visir.is/g/20262885641d/island-og-adildarvidraedur-vid-esb-samningsmark-mid-og-hags-munir",
+      "publisher": "Innherji / Vísir",
+      "year": "2026"
+    },
+    {
+      "title": "Spurt og svarað um áliðnað",
+      "url": "https://www.samal.is/is/spurt-og-svarad",
+      "publisher": "Samál – Samtök álframleiðenda",
+      "year": "2024"
+    }
+  ]
+}

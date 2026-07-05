@@ -1,0 +1,164 @@
+{
+  "topic": "Tollabandalag, viðskiptasamningar, stækkunarferli ESB og hvalveiðar",
+  "summary": "ESB-aðild myndi færa Ísland úr EFTA og inn í tollabandalag ESB með sameiginlegri tollskrá og viðskiptastefnu. Á móti fullu tollfrelsi fyrir sjávarafurðir og búvörur inn á langstærsta markaðinn (66,5% vöruútflutnings fór til ESB-27 ríkja árið 2025) félli niður sjálfstæð fríverslunarstefna: samningurinn við Kína frá 2013 — sá eini sinnar tegundar í Vestur-Evrópu — og nýir EFTA-samningar við Indland, Taíland og Malasíu féllu úr gildi gagnvart Íslandi. Í tollastríði Bandaríkjanna hefur staða Íslands utan ESB þó ekki reynst skjól: tollur á íslenskar vörur hækkaði úr 10% í 15% í ágúst 2025 án nokkurs samnings, á meðan ESB samdi um 15% heildarþak með undanþágum. Ísland er tæknilega vel í stakk búið til hraðra viðræðna — 27 af 33 köflum voru opnaðir 2010–2013 og utanríkisráðherra hefur nefnt að aðild gæti orðið strax 2028 — en ferlið krefst einróma samþykkis 27 aðildarríkja í hverju skrefi; opnunarskilyrði vegna makríldeilunnar 2011–2013 og neitunarvald Ungverjalands gagnvart Úkraínu og Moldóvu sýna að einstök ríki geta tafið ferlið eða sett skilyrði. Hvalveiðar samræmast ekki ESB-rétti: vistgerðatilskipunin (viðauki IV) bannar dráp allra hvala og engin undanþága er fyrir atvinnuveiðar. Veiðar Hvals hf. hófust á ný í júní 2026 (ráðgjöf Hafrannsóknastofnunar 150 langreyðar) en atvinnuvegaráðherra hefur boðað löggjöf um bann og Japansmarkaður er nánast horfinn — málið er því fremur táknrænt en efnahagslegt í aðildarumræðunni. Þjóðaratkvæðagreiðslan 29. ágúst 2026 snýst aðeins um framhald viðræðna; endanlegur aðildarsamningur færi aftur í þjóðaratkvæði.",
+  "key_facts": [
+    {
+      "fact": "Hlutur ESB-27 í vöruútflutningi Íslands árið 2025; Bretland 9,9%, Bandaríkin 9,3%, Kína 2,8% (útreikningur úr mánaðartöflu Hagstofunnar UTA06003)",
+      "value": "66,5%",
+      "year": "2025",
+      "source_url": "https://px.hagstofa.is/pxis/pxweb/is/Efnahagur/Efnahagur__utanrikisverslun__1_voruvidskipti__01_voruskipti/UTA06003.px"
+    },
+    {
+      "fact": "Hlutur EES-ríkja í heildarvöruútflutningi Íslands 2024 samkvæmt lokatölum Hagstofunnar",
+      "value": "77%",
+      "year": "2024",
+      "source_url": "https://www.hagstofa.is/utgafur/frettasafn/utanrikisverslun/voruvidskipti-arid-2024-lokatolur/"
+    },
+    {
+      "fact": "Fríverslunarsamningur Íslands og Kína, fyrsti samningur Kína við Evrópuríki — félli niður við ESB-aðild þar sem ESB hefur engan fríverslunarsamning við Kína",
+      "value": "Undirritaður 2013, í gildi 2014",
+      "year": "2013",
+      "source_url": "https://www.government.is/topics/foreign-affairs/external-trade/free-trade-agreements/free-trade-agreement-between-iceland-and-china/"
+    },
+    {
+      "fact": "Bandaríkin lögðu 10% toll á íslenskar vörur í apríl 2025 og hækkuðu hann í 15% með forsetatilskipun 1. ágúst 2025",
+      "value": "10% → 15%",
+      "year": "2025",
+      "source_url": "https://utvarpsaga.is/15-tollur-settur-a-islenskar-vorur-i-bandarikjunum/"
+    },
+    {
+      "fact": "ESB samdi við Bandaríkin í júlí–ágúst 2025 um 15% heildarþak tolla (engin „stöflun“ ofan á MFN-tolla) með undanþágulistum fyrir tilteknar vörur — Ísland stendur utan slíks samnings",
+      "value": "15% heildarþak ESB",
+      "year": "2025",
+      "source_url": "https://commission.europa.eu/topics/trade/eu-us-trade-deal_en"
+    },
+    {
+      "fact": "Um 90% íslenskra sjávarafurða til ESB bera engan toll (EES-bókun 9, tvíhliða samningar og tollkvótar) og aðeins um 2% fullan toll; við ESB-aðild yrði tollfrelsið algjört",
+      "value": "~90% tollfrjálst í dag",
+      "source_url": "https://www.evropuvefur.is/svar.php?id=60508"
+    },
+    {
+      "fact": "Staða aðildarviðræðnanna þegar þær voru settar á ís snemma árs 2013: 27 af 33 köflum opnaðir og 11 lokað til bráðabirgða; sjávarútvegskaflinn var aldrei opnaður, m.a. vegna krafna Frakklands, Írlands, Portúgals og Spánar um opnunarskilyrði í tengslum við makríldeiluna",
+      "value": "27/33 kaflar opnaðir, 11 lokað",
+      "year": "2013",
+      "source_url": "https://www.althingi.is/altext/pdf/143/s/0610.pdf"
+    },
+    {
+      "fact": "Alþingi samþykkti 28. maí 2026 þingsályktun (þál. 14/157) um þjóðaratkvæðagreiðslu 29. ágúst 2026 með spurningunni „Á Ísland að hefja á ný aðildarviðræður við Evrópusambandið?“",
+      "value": "Þjóðaratkvæði 29. ágúst 2026",
+      "year": "2026",
+      "source_url": "https://www.althingi.is/altext/157/s/1245.html"
+    },
+    {
+      "fact": "Hvalveiðileyfi Hvals hf. frá desember 2024 gildir í fimm ár og heimilar allt að 209 langreyðar á ári; ráðgjöf Hafrannsóknastofnunar fyrir 2026 er að hámarki 150 dýr og veiðar hófust á ný í júní 2026 eftir tveggja ára hlé",
+      "value": "209 dýr/ári í leyfi; ráðgjöf 150 (2026)",
+      "year": "2026",
+      "source_url": "https://www.hafogvatn.is/is/midlun/frettir-og-tilkynningar/radgjof-um-hvalveidar-2026"
+    },
+    {
+      "fact": "Vistgerðatilskipun ESB (viðauki IV) verndar allar hvalategundir gegn drápi, föngun og truflun og bannar sölu afurða; engin undanþága er fyrir atvinnuveiðar — ESB-aðild myndi að óbreyttu binda enda á hvalveiðar í atvinnuskyni",
+      "value": "Fortakslaust bann í ESB-rétti",
+      "source_url": "https://environment.ec.europa.eu/topics/nature-and-biodiversity/international-whaling_en"
+    }
+  ],
+  "pros": [
+    "Fullt og varanlegt tollfrelsi fyrir sjávarafurðir inn á langstærsta útflutningsmarkaðinn: tollar sem enn leggjast á fullunnar afurðir (t.d. humar, makríl og tilteknar ferskar afurðir) hyrfu, sem drægi úr hvata til að flytja fullvinnslu úr landi — EES-bókun 9 og tollkvótar veita aðeins hlutabætur (Evrópuvefurinn; stjornarradid.is).",
+    "Skjól af sameiginlegri viðskiptastefnu ESB í tollastríði: ESB náði 15% heildarþaki með undanþágum gagnvart Bandaríkjunum sumarið 2025 á meðan Ísland fékk einhliða 15% toll án nokkurs samnings — lítið ríki hefur takmarkað samningsafl eitt síns liðs.",
+    "Aðgangur að fríverslunarneti ESB, því stærsta í heimi, m.a. djúpum samningum við Kanada (CETA), Japan og Bretland (TCA), sem í sjávarafurðum ganga sums staðar lengra en samningar EFTA.",
+    "Tollar á búvörum frá ESB féllu niður við inngöngu í tollabandalagið; eldri greiningar Evrópuvefsins benda til að verð tiltekinna búvara gæti lækkað um 7–15% (vb.is; Evrópuvefurinn).",
+    "Ísland fengi atkvæðisrétt um viðskipta- og tollastefnu sem það hefur engin formleg áhrif á í dag; í EES tekur Ísland við stórum hluta regluverksins án atkvæðis.",
+    "Ísland er í einstakri stöðu til hraðrar aðildar („stysta leiðin“ í stækkunarferlinu): 27 af 33 köflum voru þegar opnaðir 2010–2013 og utanríkisráðherra hefur sagt aðild mögulega strax 2028 ef þjóðin samþykkir framhald viðræðna (Brussels Signal; Wikipedia)."
+  ],
+  "cons": [
+    "Ísland yrði að taka upp ytri tollskrá ESB, yfirgefa EFTA og segja skilið við eigin fríverslunarsamninga — þar á meðal Kína-samninginn frá 2013 (þann eina sinnar tegundar í Vestur-Evrópu) og nýja EFTA-samninga við Indland (TEPA í gildi 1. okt. 2025), Taíland, Malasíu og Úkraínu.",
+    "Sjálfstæð og sveigjanleg viðskiptastefna glataðist: Ísland gæti ekki lengur samið hratt á eigin forsendum eins og við Bretland 2021 (fyrsti heildarsamningur eftir Brexit ásamt Noregi og Liechtenstein) og Kína 2013.",
+    "Ytri tollur ESB gæti hækkað verð á innflutningi frá þriðju ríkjum — Kína er næststærsta einstaka innflutningslandið (11,8% vöruinnflutnings 2025) og tollar á ýmsar vörur þaðan og frá Bandaríkjunum myndu hækka við inngöngu í tollabandalagið (vb.is; Evrópuvefurinn).",
+    "Hraður aðildartími er ekki tryggður: hvert skref krefst einróma samþykkis 27 ríkja; 2011–2013 kröfðust Frakkland, Írland, Portúgal og Spánn opnunarskilyrða fyrir sjávarútvegskaflann vegna makríldeilunnar og neitunarvald Ungverjalands hefur tafið Úkraínu og Moldóvu — einstök aðildarríki geta sett Íslandi skilyrði á ný.",
+    "ESB-aðild bindur enda á hvalveiðar í atvinnuskyni án möguleika á undanþágu (vistgerðatilskipunin, viðauki IV) — framsal á forræði yfir nýtingu sjávarspendýra, þótt efnahagslegt vægi veiðanna sé orðið hverfandi.",
+    "Viðbótarávinningur tollabandalagsins er takmarkaður: EES-samningurinn tryggir nú þegar fullt tollfrelsi iðnaðarvara og um 90% sjávarafurða til ESB bera engan toll — stór hluti ábatans er þegar í hendi."
+  ],
+  "data_series": [
+    {
+      "name": "Hlutdeild landa og svæða í vöruútflutningi Íslands 2025",
+      "unit": "%",
+      "source": "Hagstofa Íslands, PxWeb-tafla UTA06003 (útreikningur, sótt 5. júlí 2026)",
+      "points": [
+        { "label": "ESB-27", "value": 66.5 },
+        { "label": "Bretland", "value": 9.9 },
+        { "label": "Bandaríkin", "value": 9.3 },
+        { "label": "Noregur", "value": 3.6 },
+        { "label": "Kína", "value": 2.8 },
+        { "label": "Japan", "value": 1.0 },
+        { "label": "Sviss", "value": 1.0 },
+        { "label": "Færeyjar", "value": 0.9 },
+        { "label": "Önnur lönd", "value": 5.0 }
+      ]
+    },
+    {
+      "name": "Hlutdeild landa og svæða í vöruinnflutningi Íslands 2025",
+      "unit": "%",
+      "source": "Hagstofa Íslands, PxWeb-tafla UTA06003 (útreikningur, sótt 5. júlí 2026)",
+      "points": [
+        { "label": "ESB-27", "value": 44.9 },
+        { "label": "Kína", "value": 11.8 },
+        { "label": "Noregur", "value": 9.8 },
+        { "label": "Bandaríkin", "value": 6.9 },
+        { "label": "Bretland", "value": 3.6 },
+        { "label": "Japan", "value": 1.3 },
+        { "label": "Önnur lönd", "value": 21.7 }
+      ]
+    },
+    {
+      "name": "Veiddar langreyðar við Ísland",
+      "unit": "dýr",
+      "source": "Wikipedia: Whaling in Iceland; IFAW; mbl.is (veiðar hófust á ný í júní 2026, ráðgjöf 150 dýr)",
+      "points": [
+        { "label": "2018", "value": 146 },
+        { "label": "2019", "value": 0 },
+        { "label": "2020", "value": 0 },
+        { "label": "2021", "value": 0 },
+        { "label": "2022", "value": 148 },
+        { "label": "2023", "value": 24 },
+        { "label": "2024", "value": 0 },
+        { "label": "2025", "value": 0 }
+      ]
+    }
+  ],
+  "critical_claims": [
+    "66,5% vöruútflutnings Íslands fór til ESB-27 ríkja árið 2025, 9,9% til Bretlands, 9,3% til Bandaríkjanna og 2,8% til Kína (útreikningur úr PxWeb-töflu Hagstofu Íslands UTA06003, sótt 5. júlí 2026).",
+    "Bandaríkin hækkuðu toll á íslenskar vörur úr 10% í 15% með forsetatilskipun 1. ágúst 2025 (gildistaka 7. ágúst), á sama tíma og ESB samdi um 15% heildarþak tolla með undanþágum (framkvæmdastjórn ESB; Congressional Research Service; Útvarp Saga)."
+  ],
+  "sources": [
+    { "title": "Vöruviðskipti árið 2024, lokatölur", "url": "https://www.hagstofa.is/utgafur/frettasafn/utanrikisverslun/voruvidskipti-arid-2024-lokatolur/", "publisher": "Hagstofa Íslands", "year": "2025" },
+    { "title": "Útflutningur og innflutningur eftir löndum 2015–2026 (UTA06003)", "url": "https://px.hagstofa.is/pxis/pxweb/is/Efnahagur/Efnahagur__utanrikisverslun__1_voruvidskipti__01_voruskipti/UTA06003.px", "publisher": "Hagstofa Íslands", "year": "2026" },
+    { "title": "Free Trade Agreement between Iceland and China", "url": "https://www.government.is/topics/foreign-affairs/external-trade/free-trade-agreements/free-trade-agreement-between-iceland-and-china/", "publisher": "Stjórnarráð Íslands", "year": "2014" },
+    { "title": "China-Iceland Free Trade Agreement (briefing)", "url": "https://www.europarl.europa.eu/thinktank/en/document/LDM_BRI(2013)130631", "publisher": "European Parliament", "year": "2013" },
+    { "title": "EEA EFTA States sign a free trade agreement with the UK", "url": "https://www.efta.int/media-resources/news/eea-efta-states-sign-free-trade-agreement-uk", "publisher": "EFTA", "year": "2021" },
+    { "title": "EFTA-India Trade and Economic Partnership Agreement enters into force", "url": "https://www.efta.int/media-resources/news/efta-india-trade-and-economic-partnership-agreement-enters-force-joint", "publisher": "EFTA", "year": "2025" },
+    { "title": "The EU-US trade deal: Restoring stability and predictability", "url": "https://commission.europa.eu/topics/trade/eu-us-trade-deal_en", "publisher": "European Commission", "year": "2025" },
+    { "title": "U.S.-EU Tariffs and Trade Framework Agreement (IF13107)", "url": "https://www.congress.gov/crs-product/IF13107", "publisher": "Congressional Research Service", "year": "2025" },
+    { "title": "Bandaríkin leggja 10% toll á íslenskar vörur – SVÞ hvetur til aðgerða", "url": "https://svth.is/bandarikin-leggja-10-toll-a-islenskar-vorur-svth-hvetur-til-adgerda/", "publisher": "Samtök verslunar og þjónustu", "year": "2025" },
+    { "title": "15% tollur settur á íslenskar vörur í Bandaríkjunum", "url": "https://utvarpsaga.is/15-tollur-settur-a-islenskar-vorur-i-bandarikjunum/", "publisher": "Útvarp Saga", "year": "2025" },
+    { "title": "Hagsjá: Stór hluti íslensks vöruútflutnings til Bandaríkjanna undanþeginn tollum", "url": "https://www.landsbankinn.is/umraedan/efnahagsmal/stor-hluti-islensks-voruutflutnings-til-bandarikjanna-undantheginn-tollum", "publisher": "Landsbankinn", "year": "2025" },
+    { "title": "Nýir tollfrjálsir kvótar Evrópusambandsins á íslenskum sjávar- og eldisafurðum taka gildi 1. janúar 2025", "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/27/Nyir-tollfrjalsir-kvotar-Evropusambandsins-a-islenskum-sjavar-og-eldisafurdum-taka-gildi-1.-januar-2025/", "publisher": "Stjórnarráð Íslands", "year": "2024" },
+    { "title": "Hvaða áhrif mundi innganga Íslands í ESB hafa á frelsi í viðskiptum með íslenskar sjávarafurðir?", "url": "https://www.evropuvefur.is/svar.php?id=60508", "publisher": "Evrópuvefurinn (Háskóli Íslands)" },
+    { "title": "Tollar á búvörum frá ESB hverfi en hækki annars staðar", "url": "https://vb.is/frettir/tollar-a-buvorum-fra-esb-hverfi-en-haekki-annars-stadar/", "publisher": "Viðskiptablaðið" },
+    { "title": "Skýrsla utanríkisráðherra um aðildarviðræður við Evrópusambandið (þskj. 610, 143. löggjafarþing)", "url": "https://www.althingi.is/altext/pdf/143/s/0610.pdf", "publisher": "Alþingi", "year": "2014" },
+    { "title": "Aðildarviðræður Íslands við ESB (úttekt)", "url": "https://ams.overcastcdn.com/documents/Uttekt-AMS-um-adildarvidraedur-Islands-vid-ESB.pdf", "publisher": "Alþjóðamálastofnun Háskóla Íslands" },
+    { "title": "Þál. 14/157: þjóðaratkvæðagreiðsla um framhald viðræðna um aðild Íslands að Evrópusambandinu (þskj. 1245)", "url": "https://www.althingi.is/altext/157/s/1245.html", "publisher": "Alþingi", "year": "2026" },
+    { "title": "Þjóðaratkvæðagreiðsla um framhald aðildarviðræðna við Evrópusambandið", "url": "https://www.stjornarradid.is/verkefni/utanrikismal/evropusamvinna/thjodaratkvaedagreidsla", "publisher": "Stjórnarráð Íslands", "year": "2026" },
+    { "title": "2026 Icelandic European Union membership negotiations referendum", "url": "https://en.wikipedia.org/wiki/2026_Icelandic_European_Union_membership_negotiations_referendum", "publisher": "Wikipedia", "year": "2026" },
+    { "title": "EU agrees launch of accession process for Ukraine and Moldova", "url": "https://www.aljazeera.com/amp/news/2026/6/12/eu-agrees-launch-of-accession-process-for-ukraine-and-moldova", "publisher": "Al Jazeera", "year": "2026" },
+    { "title": "The new enlargement package sends the right message – now the EU needs the backbone to go forward", "url": "https://www.ceps.eu/the-new-enlargement-package-sends-the-right-message-now-the-eu-needs-the-backbone-to-go-forward/", "publisher": "CEPS", "year": "2025" },
+    { "title": "Iceland to hold referendum on reopening EU membership talks", "url": "https://brusselssignal.eu/2026/05/iceland-to-hold-referendum-on-reopening-eu-membership-talks/", "publisher": "Brussels Signal", "year": "2026" },
+    { "title": "Icelandic government calls for EU referendum on 29 August", "url": "https://newunionpost.eu/2026/03/07/iceland-calls-eu-referendum-accession/", "publisher": "New Union Post", "year": "2026" },
+    { "title": "Iceland plans to resume whale hunting this summer", "url": "https://news.mongabay.com/short-article/2026/05/iceland-plans-to-resume-whale-hunting-this-summer/", "publisher": "Mongabay", "year": "2026" },
+    { "title": "Ráðgjöf um hvalveiðar 2026", "url": "https://www.hafogvatn.is/is/midlun/frettir-og-tilkynningar/radgjof-um-hvalveidar-2026", "publisher": "Hafrannsóknastofnun", "year": "2026" },
+    { "title": "Tveir hvalir veiddir og á leið í land", "url": "https://www.mbl.is/200milur/frettir/2026/06/22/tveir_hvalir_veiddir_og_a_leid_i_land/", "publisher": "mbl.is", "year": "2026" },
+    { "title": "„Hvalveiðarnar ómannúðlegar og tilgangslausar“", "url": "https://www.mbl.is/frettir/innlent/2026/06/23/hvalveidarnar_omannudlegar_og_tilgangslausar/", "publisher": "mbl.is", "year": "2026" },
+    { "title": "International Whaling", "url": "https://environment.ec.europa.eu/topics/nature-and-biodiversity/international-whaling_en", "publisher": "European Commission" },
+    { "title": "Iceland's Whaling Practices – answering citizens' concerns", "url": "https://epthinktank.eu/2025/02/05/icelands-whaling-practices-answering-citizens-concerns/", "publisher": "European Parliamentary Research Service", "year": "2025" },
+    { "title": "Iceland Issues Whaling Licenses, but No Fin Whale Hunt Planned for Summer 2025", "url": "https://arcticportal.org/ap-library/news/3744-iceland-issues-whaling-licenses-but-no-fin-whale-hunt-planned-for-summer-2025", "publisher": "Arctic Portal", "year": "2025" },
+    { "title": "Whaling in Iceland", "url": "https://en.wikipedia.org/wiki/Whaling_in_Iceland", "publisher": "Wikipedia" }
+  ]
+}

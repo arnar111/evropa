@@ -1,0 +1,210 @@
+{
+  "topic": "Gjaldmiðill og peningastefna",
+  "summary": "Ísland rekur minnsta sjálfstæða fljótandi gjaldmiðil heims og greiðir fyrir það með viðvarandi vaxtamun og hærri verðbólgu en evrusvæðið. Í júlí 2026 eru meginvextir Seðlabanka Íslands 7,75% eftir tvær hækkanir á árinu (mars og maí 2026), á sama tíma og stýrivextir ECB eru 2,25–2,40% eftir fyrstu hækkun bankans frá 2023 — vaxtamunurinn er um 5,4 prósentustig. Verðbólga á Íslandi mældist 5,1% í maí 2026 en 2,8% á evrusvæðinu í júní 2026. Á tímabilinu 2015–2025 var verðbólga á Íslandi að meðaltali um 4,1% á ári en um 2,4% á evrusvæðinu. Munurinn birtist beint í húsnæðiskostnaði: breytilegir óverðtryggðir íbúðavextir Landsbankans eru meginvextir SÍ að viðbættu 2,5 prósentustiga föstu álagi (um 10,25% nú) en meðalvextir nýrra íbúðalána með breytilegum vöxtum á evrusvæðinu voru 3,56% í apríl 2026. Gengi krónunnar sveiflast verulega: ársmeðalgengi evru fór úr 120,8 kr. (2017) í 154,6 kr. (2020), um 28% veiking á þremur árum. Að baki krónunni stendur gjaldeyrisforði upp á um 935 ma.kr. auk 35 ma.kr. í gulli (árslok 2025) sem ber neikvæðan vaxtamun. Á móti kemur að sveigjanlegt gengi hefur dempað áföll (2008, 2020) og hagsveifla Íslands fylgir ekki evrusvæðinu — í dag þyrfti Ísland mun hærri vexti en ECB býður. Sérrit Seðlabankans nr. 7 (2012) taldi evruna augljósasta valkostinn ef skipt yrði um gjaldmiðil en gaf enga afdráttarlausa forskrift. Ísland uppfyllir í dag hvorki verðbólgu- né vaxtaskilyrði Maastricht-sáttmálans og upptaka evru tæki mörg ár eftir hugsanlega aðild (a.m.k. tvö ár í ERM II).",
+  "key_facts": [
+    {
+      "fact": "Meginvextir Seðlabanka Íslands eru 7,75% eftir 0,25 prósentustiga hækkun 20. maí 2026 — aðra hækkunina í röð eftir fyrstu vaxtahækkun síðan 2023 í mars 2026.",
+      "value": "7,75%",
+      "year": "2026",
+      "source_url": "https://vb.is/frettir/spa-thvi-ad-styrivextir-haekki-i-naestu-viku/"
+    },
+    {
+      "fact": "Stýrivextir ECB eftir hækkun 11. júní 2026 (gildistaka 17. júní): innlánsvextir 2,25%, meginfjármögnunarvextir 2,40% — fyrsta hækkun ECB síðan 2023, m.a. vegna orkuverðshækkana í kjölfar átaka við Íran.",
+      "value": "2,25% / 2,40%",
+      "year": "2026",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html"
+    },
+    {
+      "fact": "Verðbólga á Íslandi var 5,1% á ársgrundvelli í maí 2026 en verðbólga á evrusvæðinu 2,8% í júní 2026 (bráðabirgðamat Eurostat) — munurinn er 2,3 prósentustig.",
+      "value": "5,1% vs 2,8%",
+      "year": "2026",
+      "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01072026-ap"
+    },
+    {
+      "fact": "Ársmeðaltal verðbólgu á Íslandi 2025 var 4,1% (2024: 5,9%, 2023: 8,8%) samkvæmt vísitölu neysluverðs Hagstofu Íslands.",
+      "value": "4,1%",
+      "year": "2025",
+      "source_url": "https://hagstofa.is/utgafur/frettasafn/verdlag/visitala-neysluverds-i-desember-2025/"
+    },
+    {
+      "fact": "Breytilegir óverðtryggðir íbúðavextir Landsbankans bera 2,5 prósentustiga fast álag ofan á meginvexti Seðlabankans (10% við tilkynningu í október 2025, um 10,25% miðað við meginvexti í júlí 2026); verðtryggðir breytilegir vextir voru 3,15% að viðbættum verðbótum.",
+      "value": "≈10,25% óverðtryggt",
+      "year": "2025-2026",
+      "source_url": "https://www.landsbankinn.is/frettir/2025/10/24/breytingar-a-frambodi-nyrra-ibudalana"
+    },
+    {
+      "fact": "Meðalvextir nýrra íbúðalána á evrusvæðinu í apríl 2026: 3,56% með breytilegum vöxtum (binding allt að 1 ári) og 3,31% með bindingu yfir 10 ár — um 6,7 prósentustigum lægri en breytilegir óverðtryggðir vextir á Íslandi.",
+      "value": "3,56% / 3,31%",
+      "year": "2026",
+      "source_url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2606~2665fb5ea4.en.html"
+    },
+    {
+      "fact": "Gjaldeyrisforði Seðlabankans nam um 935 ma.kr. í erlendum gjaldeyri auk 35 ma.kr. í gulli í árslok 2025, fjármagnaður að stórum hluta með 524 ma.kr. innlendum skuldum; forðahald ber neikvæðan vaxtamun og gengistap forðans 2021–2024 nam samtals 58 ma.kr.",
+      "value": "≈970 ma.kr.",
+      "year": "2025",
+      "source_url": "https://www.visindavefur.is/svar.php?id=65443"
+    },
+    {
+      "fact": "Ársmeðalgengi evru gagnvart krónu sveiflaðist frá 120,8 kr. (2017) upp í 154,6 kr. (2020) — um 28% veiking krónunnar á þremur árum; ársmeðaltal 2025 var 144,7 kr.",
+      "value": "120,8–154,6 kr.",
+      "year": "2015-2025",
+      "source_url": "https://www.exchange-rates.org/exchange-rate-history/eur-isk"
+    },
+    {
+      "fact": "Sérrit Seðlabanka Íslands nr. 7, „Valkostir Íslands í gjaldmiðils- og gengismálum“ (600+ bls., 2012), komst að þeirri niðurstöðu að tenging við eða upptaka evru væri augljósasti kosturinn ef horfið yrði frá krónunni, en tók fram að engin hagfræðileg forskrift væri til um hvor leiðin væri betri.",
+      "value": "Sérrit nr. 7",
+      "year": "2012",
+      "source_url": "https://www.sedlabanki.is/utgefid-efni/rit-og-skyrslur/rit/2012/09/17/Serrit-7-Valkostir-Islands-i-gjaldmidils-og-gengismalum/"
+    },
+    {
+      "fact": "Afkoma hins opinbera á Íslandi var neikvæð um 2,8% af VLF 2025 (rétt innan 3% Maastricht-viðmiðs), skuldahlutfall ríkissjóðs stefnir í 37,4% af VLF í árslok 2026 og hallalaus fjárlög eru áformuð 2027 — en verðbólga (5,1%) og ávöxtunarkrafa 10 ára ríkisbréfa (um 7,0% í júní 2026) eru langt yfir Maastricht-viðmiðum.",
+      "value": "-2,8% af VLF; 10 ára vextir ≈7,0%",
+      "year": "2025-2026",
+      "source_url": "https://hagstofa.is/utgafur/frettasafn/fjarmal-hins-opinbera/fjarmal-hins-opinbera-2025-bradabirgdatolur/"
+    }
+  ],
+  "pros": [
+    "Vaxtamunurinn við evrusvæðið er um 5,4 prósentustig á stýrivöxtum (7,75% vs 2,40% í júlí 2026) og hefur verið viðvarandi um árabil; með evru myndi fjármagnskostnaður ríkis, fyrirtækja og heimila lækka verulega til lengri tíma.",
+    "Íbúðalánavextir eru margfalt hærri á Íslandi: breytilegir óverðtryggðir vextir um 10,25% á móti 3,56% meðalvöxtum nýrra íbúðalána á evrusvæðinu (apríl 2026). Evrusinnar (t.d. greinar í DV 2025) meta heildarkostnað krónunnar allt að 500 ma.kr. á ári og 200–250 þús. kr. á mánuði fyrir heimili með 50 m.kr. lán — tölurnar eru umdeildar en stærðargráðan á vaxtamuninum er staðfest í opinberum gögnum.",
+    "Verðbólga hefur verið kerfisbundið hærri á Íslandi: að meðaltali um 4,1% á ári 2015–2025 á móti um 2,4% á evrusvæðinu, og 5,1% vs 2,8% um mitt ár 2026. Trúverðug peningastefna ECB myndi festa verðbólguvæntingar við 2% markmið.",
+    "Gengisáhætta gagnvart stærsta viðskiptasvæði Íslands hyrfi — evrusvæðið er ráðandi í utanríkisviðskiptum og erlendum skuldum þjóðarbúsins samkvæmt Sérriti SÍ nr. 7 (2012) — og viðskiptakostnaður við gjaldmiðlaskipti félli niður.",
+    "Kostnaður við gjaldeyrisforða (um 935 ma.kr. + 35 ma.kr. gull í árslok 2025) með neikvæðum vaxtamun og 58 ma.kr. gengistapi 2021–2024 myndi að mestu falla niður, enda tæki Seðlabanki Evrópu við bakhjarlshlutverkinu.",
+    "Verðtryggð húsnæðislán — séríslenskt fyrirkomulag sem er bein afleiðing af verðbólgusögu krónunnar og færir verðbólguáhættu yfir á heimilin — gætu fjarað út í lágvaxta- og lágverðbólguumhverfi evrunnar."
+  ],
+  "cons": [
+    "Hagsveifla Íslands er ekki samstillt evrusvæðinu: um mitt ár 2026 þarf Ísland 7,75% stýrivexti á meðan ECB er með 2,25–2,40%. Með evru hefðu íslenskir raunvextir verið djúpt neikvæðir 2021–2026 og magnað þenslu og húsnæðisverðbólgu.",
+    "Sveigjanlegt gengi krónunnar er höggdeyfir fyrir einhæft hagkerfi (sjávarútvegur, ál, ferðaþjónusta): gengisfallið 2008 og veiking krónunnar 2020 endurheimtu samkeppnishæfni hratt. Á evrusvæðinu þyrfti aðlögun að ganga í gegnum laun og atvinnuleysi, sbr. reynslu jaðarríkja evrusvæðisins eftir 2010.",
+    "Evran fengist ekki strax við aðild: Ísland uppfyllir í dag hvorki verðbólguskilyrði Maastricht (verðbólga 5,1% í maí 2026) né vaxtaskilyrðið (10 ára ríkisbréf um 7,0%), og ERM II krefst a.m.k. tveggja ára gengisstöðugleika. Raunhæf evruupptaka væri því vart fyrr en mörgum árum eftir inngöngu — og fram að því héldust ókostir krónunnar óbreyttir.",
+    "Sérrit Seðlabankans nr. 7 (2012) — ítarlegasta úttekt sem gerð hefur verið — gaf enga afdráttarlausa hagfræðilega forskrift og benti á að sveigjanlegt gengi kunni að hafa auðveldað viðsnúninginn eftir 2008; evruaðild geti bæði varið gegn lausafjárkreppum og torveldað endurreisn eftir áföll.",
+    "Evran tryggir ekki sjálfkrafa lága verðbólgu á Íslandi: innlendir þættir (húsnæðismarkaður, launaskrið, fákeppni) geta haldið verðbólgu yfir evrusvæðismeðaltali, og innan myntbandalags hefði Ísland engin peningaleg tæki til að bregðast við slíku fráviki.",
+    "Stærstu kostnaðartölur evrusinnna (500 ma.kr. á ári, 12% af VLF) koma úr pólitískum greinaskrifum og byggja á þeirri einfölduðu forsendu að allur vaxtamunur hyrfi við evruupptöku; reynsla annarra smáríkja bendir til að hluti munarins skýrist af öðru en gjaldmiðlinum."
+  ],
+  "data_series": [
+    {
+      "name": "Meginvextir Seðlabanka Íslands (árslok; 2026 = júlí 2026)",
+      "unit": "%",
+      "source": "Seðlabanki Íslands (cb.is/statistics/interest-rates/); vb.is 2026",
+      "points": [
+        { "label": "2015", "value": 5.75 },
+        { "label": "2016", "value": 5.0 },
+        { "label": "2017", "value": 4.25 },
+        { "label": "2018", "value": 4.5 },
+        { "label": "2019", "value": 3.0 },
+        { "label": "2020", "value": 0.75 },
+        { "label": "2021", "value": 2.0 },
+        { "label": "2022", "value": 6.0 },
+        { "label": "2023", "value": 9.25 },
+        { "label": "2024", "value": 8.5 },
+        { "label": "2025", "value": 7.25 },
+        { "label": "2026 (júlí)", "value": 7.75 }
+      ]
+    },
+    {
+      "name": "Innlánsvextir ECB (deposit facility, árslok; 2026 = júlí 2026)",
+      "unit": "%",
+      "source": "Seðlabanki Evrópu (ECB Data Portal / mp260611)",
+      "points": [
+        { "label": "2015", "value": -0.3 },
+        { "label": "2016", "value": -0.4 },
+        { "label": "2017", "value": -0.4 },
+        { "label": "2018", "value": -0.4 },
+        { "label": "2019", "value": -0.5 },
+        { "label": "2020", "value": -0.5 },
+        { "label": "2021", "value": -0.5 },
+        { "label": "2022", "value": 2.0 },
+        { "label": "2023", "value": 4.0 },
+        { "label": "2024", "value": 3.0 },
+        { "label": "2025", "value": 2.0 },
+        { "label": "2026 (júlí)", "value": 2.25 }
+      ]
+    },
+    {
+      "name": "Verðbólga á Íslandi (VNV, ársmeðaltal; 2026 = 12 mán. breyting í maí)",
+      "unit": "%",
+      "source": "Hagstofa Íslands (hagstofa.is); Trading Economics fyrir maí 2026",
+      "points": [
+        { "label": "2015", "value": 1.6 },
+        { "label": "2016", "value": 1.7 },
+        { "label": "2017", "value": 1.8 },
+        { "label": "2018", "value": 2.7 },
+        { "label": "2019", "value": 3.0 },
+        { "label": "2020", "value": 2.8 },
+        { "label": "2021", "value": 4.4 },
+        { "label": "2022", "value": 8.3 },
+        { "label": "2023", "value": 8.8 },
+        { "label": "2024", "value": 5.9 },
+        { "label": "2025", "value": 4.1 },
+        { "label": "2026 (maí)", "value": 5.1 }
+      ]
+    },
+    {
+      "name": "Verðbólga á evrusvæðinu (HICP, ársmeðaltal; 2025 áætlun ≈2,1%; 2026 = bráðabirgðamat júní)",
+      "unit": "%",
+      "source": "Eurostat (ec.europa.eu/eurostat); flash estimate 1. júlí 2026",
+      "points": [
+        { "label": "2015", "value": 0.2 },
+        { "label": "2016", "value": 0.2 },
+        { "label": "2017", "value": 1.5 },
+        { "label": "2018", "value": 1.8 },
+        { "label": "2019", "value": 1.2 },
+        { "label": "2020", "value": 0.3 },
+        { "label": "2021", "value": 2.6 },
+        { "label": "2022", "value": 8.4 },
+        { "label": "2023", "value": 5.4 },
+        { "label": "2024", "value": 2.4 },
+        { "label": "2025", "value": 2.1 },
+        { "label": "2026 (júní)", "value": 2.8 }
+      ]
+    },
+    {
+      "name": "Gengi evru í íslenskum krónum (EUR/ISK, ársmeðaltal)",
+      "unit": "ISK á evru",
+      "source": "Seðlabanki Íslands / ECB viðmiðunargengi; exchange-rates.org fyrir 2022–2025",
+      "points": [
+        { "label": "2015", "value": 146.3 },
+        { "label": "2016", "value": 134.1 },
+        { "label": "2017", "value": 120.8 },
+        { "label": "2018", "value": 127.2 },
+        { "label": "2019", "value": 137.3 },
+        { "label": "2020", "value": 154.6 },
+        { "label": "2021", "value": 150.6 },
+        { "label": "2022", "value": 142.3 },
+        { "label": "2023", "value": 149.1 },
+        { "label": "2024", "value": 149.3 },
+        { "label": "2025", "value": 144.7 }
+      ]
+    }
+  ],
+  "critical_claims": [
+    "Meginvextir Seðlabanka Íslands voru hækkaðir um 0,25 prósentustig í 7,75% á vaxtaákvörðunardegi 20. maí 2026 — önnur hækkunin í röð eftir fyrstu hækkun síðan 2023 hinn 18. mars 2026 (heimildir: Viðskiptablaðið/vb.is og RÚV, 2026).",
+    "Verðbólga á Íslandi var 5,1% á ársgrundvelli í maí 2026 (Hagstofa Íslands/Trading Economics) en 2,8% á evrusvæðinu í júní 2026 samkvæmt bráðabirgðamati Eurostat birtu 1. júlí 2026.",
+    "Meðalvextir nýrra íbúðalána með breytilegum vöxtum (binding allt að 1 ári) á evrusvæðinu voru 3,56% í apríl 2026 (ECB euro area bank interest rate statistics, birt júní 2026), en breytilegir óverðtryggðir íbúðavextir Landsbankans eru meginvextir SÍ að viðbættu 2,5 prósentustiga föstu álagi — 10% við tilkynningu 24. október 2025 og um 10,25% miðað við meginvexti í júlí 2026."
+  ],
+  "sources": [
+    { "title": "Spá því að stýrivextir hækki í næstu viku", "url": "https://vb.is/frettir/spa-thvi-ad-styrivextir-haekki-i-naestu-viku/", "publisher": "Viðskiptablaðið", "year": "2026" },
+    { "title": "Stýrivextir hækkaðir í fyrsta sinn síðan 2023", "url": "https://www.ruv.is/frettir/innlent/2026-03-18-styrivextir-haekkadir-i-fyrsta-sinn-sidan-2023-470170", "publisher": "RÚV", "year": "2026" },
+    { "title": "Stýrivextir Seðlabankans óbreyttir", "url": "https://www.mbl.is/frettir/innlent/2026/02/04/styrivextir_sedlabankans_obreyttir/", "publisher": "mbl.is", "year": "2026" },
+    { "title": "Monetary policy decisions, 11 June 2026", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html", "publisher": "European Central Bank", "year": "2026" },
+    { "title": "ECB raises interest rates for the first time in three years as Iran war fuels inflation", "url": "https://www.euronews.com/business/2026/06/11/ecb-raises-interest-rates-for-the-first-time-in-three-years-as-iran-war-fuels-inflation", "publisher": "Euronews", "year": "2026" },
+    { "title": "Euro area annual inflation down to 2.8% (flash estimate, June 2026)", "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01072026-ap", "publisher": "Eurostat", "year": "2026" },
+    { "title": "Annual inflation up to 3.2% in the euro area (May 2026)", "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17062026-ap", "publisher": "Eurostat", "year": "2026" },
+    { "title": "Vísitala neysluverðs í desember 2025", "url": "https://hagstofa.is/utgafur/frettasafn/verdlag/visitala-neysluverds-i-desember-2025/", "publisher": "Hagstofa Íslands", "year": "2025" },
+    { "title": "Iceland Inflation Rate", "url": "https://tradingeconomics.com/iceland/inflation-cpi", "publisher": "Trading Economics", "year": "2026" },
+    { "title": "Euro area bank interest rate statistics: April 2026", "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2606~2665fb5ea4.en.html", "publisher": "European Central Bank", "year": "2026" },
+    { "title": "Breytingar á framboði nýrra íbúðalána", "url": "https://www.landsbankinn.is/frettir/2025/10/24/breytingar-a-frambodi-nyrra-ibudalana", "publisher": "Landsbankinn", "year": "2025" },
+    { "title": "Vaxtalækkunarferli Seðlabankans í sumarfrí?", "url": "https://www.islandsbanki.is/is/frett/vaxtalaekkunarferli-sedlabankans-i-sumarfri", "publisher": "Íslandsbanki", "year": "2025" },
+    { "title": "Sérrit 7: Valkostir Íslands í gjaldmiðils- og gengismálum", "url": "https://www.sedlabanki.is/utgefid-efni/rit-og-skyrslur/rit/2012/09/17/Serrit-7-Valkostir-Islands-i-gjaldmidils-og-gengismalum/", "publisher": "Seðlabanki Íslands", "year": "2012" },
+    { "title": "Hver er niðurstaða skýrslu Seðlabankans um valkosti Íslands í gjaldeyrismálum?", "url": "https://www.evropuvefur.is/svar.php?id=63297", "publisher": "Evrópuvefurinn (Háskóli Íslands)", "year": "2013" },
+    { "title": "Hvað kostar að halda uppi gjaldeyrisforða fyrir krónuna?", "url": "https://www.visindavefur.is/svar.php?id=65443", "publisher": "Vísindavefurinn (Háskóli Íslands)", "year": "2026" },
+    { "title": "Aukinn efnahagslegur stöðugleiki og áframhaldandi styrking ríkisfjármála", "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/07/03/Aukinn-efnahagslegur-stodugleiki-og-aframhaldandi-styrking-rikisfjarmala", "publisher": "Stjórnarráð Íslands (fjármála- og efnahagsráðuneytið)", "year": "2026" },
+    { "title": "Fjármál hins opinbera 2025, bráðabirgðatölur (afkoma neikvæð um 2,8% af VLF)", "url": "https://hagstofa.is/utgafur/frettasafn/fjarmal-hins-opinbera/fjarmal-hins-opinbera-2025-bradabirgdatolur/", "publisher": "Hagstofa Íslands", "year": "2026" },
+    { "title": "Fjárlög fyrir árið 2026 samþykkt: Markviss forgangsröðun í þágu grunnþjónustu og innviða", "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/19/Fjarlog-fyrir-arid-2026-samthykkt-Markviss-forgangsrodun-i-thagu-grunnthjonustu-og-innvida/", "publisher": "Stjórnarráð Íslands", "year": "2025" },
+    { "title": "Sigmundur Ernir: Krónan kostar íslensk heimili 250 þúsund krónur á mánuði – heildarkostnaður 500 milljarðar á ári", "url": "https://www.dv.is/eyjan/2025/02/16/sigmundur-ernir-kronan-kostar-islensk-heimili-250-thusund-kronur-manudi-heildarkostnadur-500-milljardar-ari/", "publisher": "DV", "year": "2025" },
+    { "title": "Thomas Möller skrifar: Tölum um krónuna … í alvöru!", "url": "https://www.dv.is/eyjan/2025/12/03/thomas-moller-skrifar-tolum-um-kronuna-alvoru/", "publisher": "DV", "year": "2025" },
+    { "title": "Euro (EUR) To Iceland Krona (ISK) Exchange Rate History", "url": "https://www.exchange-rates.org/exchange-rate-history/eur-isk", "publisher": "exchange-rates.org", "year": "2026" },
+    { "title": "Icelandic krona (ISK) – Euro reference exchange rate", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-isk.en.html", "publisher": "European Central Bank", "year": "2026" },
+    { "title": "Iceland 10-Year Government Bond Yield", "url": "https://tradingeconomics.com/iceland/government-bond-yield", "publisher": "Trading Economics", "year": "2026" },
+    { "title": "Interest rates (official statistics)", "url": "https://cb.is/statistics/interest-rates/", "publisher": "Seðlabanki Íslands / Central Bank of Iceland", "year": "2026" },
+    { "title": "Key ECB interest rates", "url": "https://data.ecb.europa.eu/key-figures/ecb-interest-rates-and-exchange-rates/key-ecb-interest-rates", "publisher": "European Central Bank", "year": "2026" }
+  ]
+}

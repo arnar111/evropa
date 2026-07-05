@@ -1,0 +1,371 @@
+{
+  "topic": "Landbúnaður",
+  "summary": "Íslenskur landbúnaður nýtur einna mesta stuðnings og tollverndar innan OECD. Árið 2024 nam stuðningur við framleiðendur (PSE) 51,7% af brúttótekjum búa samkvæmt OECD, samanborið við 17,2% í ESB og 14,0% að meðaltali í OECD. Um 19,4 milljarðar króna eru bundnir í búvörusamningum í fjárlögum 2026 og heildarframlög til landbúnaðar nema um 26 milljörðum; samningarnir voru framlengdir í júní 2026 til ársloka 2027. Á móti kemur að matur og óáfengar drykkjarvörur voru 43,9% dýrari á Íslandi en að meðaltali í ESB árið 2024 samkvæmt Eurostat (verðlag einkaneyslu í heild var 61,7% yfir meðaltali og Samkeppniseftirlitið metur mun á matvöruverði um 55%). Við ESB-aðild félli tollvernd gagnvart ESB-ríkjum niður og opinber verðlagning mjólkur legðist af; í staðinn fengju bændur greiðslur úr sameiginlegu landbúnaðarstefnunni (CAP) og Ísland gæti, líkt og Finnland og Svíþjóð, samið um varanlegan norðurslóðastuðning þar sem landið er allt norðan 62. breiddargráðu. Reynsla Finnlands frá 1995 sýnir bæði kosti og galla: framleiðendaverð féll um 40–50% strax við inngöngu og yfir 10% bænda hættu búskap á fyrstu þremur árunum, en matvælaverð til neytenda var 11,2% lægra árið 1997 en 1994. Sauðfjár- og nautgriparækt stæðu líklega best að vígi vegna flatarmáls- og harðbýlisstuðnings CAP, en mjólkurframleiðsla, svína-, alifugla- og eggjaframleiðsla yrðu fyrir mestum þrýstingi. Fæðuöryggissjónarmið vega þungt: innlend framleiðsla stendur undir um 90% kjötneyslu og 99% mjólkurneyslu en aðeins um 1% korns til manneldis og 43% grænmetis.",
+  "key_facts": [
+    {
+      "fact": "Stuðningur við íslenska bændur (Producer Support Estimate, PSE) nam 51,7% af brúttótekjum búa árið 2024, samanborið við 17,2% í ESB og 14,0% að meðaltali í OECD",
+      "value": "51,7% (ESB: 17,2%)",
+      "year": "2024",
+      "source_url": "https://data-explorer.oecd.org/vis?lc=en&df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_AGR_POLIND@DF_PSE&df[ag]=OECD.TAD.ARP&df[vs]=1.2"
+    },
+    {
+      "fact": "Verðlag matar og óáfengra drykkjarvara á Íslandi var 43,9% yfir meðaltali ESB árið 2024 (vísitala 143,9; ESB27=100, liður A0101); verðlag einkaneyslu í heild (E011) var 61,7% yfir meðaltali",
+      "value": "143,9 (matur; einkaneysla í heild 161,7)",
+      "year": "2024",
+      "source_url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_for_food,_beverages_and_tobacco"
+    },
+    {
+      "fact": "Um 19,4 milljarðar króna eru bundnir í búvörusamningum í fjárlögum 2026 og heildarfjárheimildir til landbúnaðarmála nema um 26 milljörðum króna",
+      "value": "19,4 ma.kr. (heild: ~26 ma.kr.)",
+      "year": "2026",
+      "source_url": "https://www.althingi.is/altext/raeda/157/rad20251203T153733.html"
+    },
+    {
+      "fact": "Búvörusamningar voru framlengdir 4. júní 2026 til loka árs 2027 og fallið frá 1% árlegri niðurtröppun framlaga; svigrúmið (um 200 m.kr.) fer í nýliðunar- og fjárfestingarstuðning í nautgripa- og sauðfjárrækt",
+      "value": "Framlenging til ársloka 2027",
+      "year": "2026",
+      "source_url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/06/04/Buvorusamningar-framlengdir"
+    },
+    {
+      "fact": "Tollasamningur Íslands og ESB frá 2015 (gildistaka 1. maí 2018) stækkaði tollfrjálsa innflutningskvóta ESB til Íslands í áföngum: ostur úr 100 í 610 tonn, alifuglakjöt í 856 tonn, svínakjöt í 700 tonn, nautakjöt í 696 tonn; á móti fékk Ísland kvóta inn á ESB-markað fyrir 4.000 tonn af skyri, 3.050 tonn af lambakjöti og 500 tonn af smjöri",
+      "value": "Ostakvóti 610 t; skyrkvóti 4.000 t",
+      "year": "2018",
+      "source_url": "https://www.althingi.is/altext/145/s/1338.html"
+    },
+    {
+      "fact": "Innlend framleiðsla stóð undir um 90% af kjötneyslu, 99% af mjólkurvöruneyslu, 96% af eggjaneyslu, 43% af grænmetisneyslu og aðeins um 1% af korni til manneldis (gögn 2019, skýrsla LbhÍ um fæðuöryggi)",
+      "value": "Kjöt 90%, mjólk 99%, korn ~1%",
+      "year": "2021",
+      "source_url": "https://www.stjornarradid.is/library/01--Frettatengt---myndir-og-skrar/ANR/KThJ/F%C3%A6%C3%B0u%C3%B6ryggi%20%C3%A1%20%C3%8Dslandi%20lokask%C3%BDrsla.pdf"
+    },
+    {
+      "fact": "Við inngöngu Finnlands í ESB árið 1995 féll framleiðendaverð landbúnaðarafurða um 40–50% strax á fyrsta ári þegar tollvernd gagnvart öðrum ESB-ríkjum hvarf",
+      "value": "-40 til -50%",
+      "year": "1995",
+      "source_url": "https://www.researchgate.net/publication/228426143_The_static_welfare_effects_of_the_accession_to_the_European_Union_on_the_Finnish_agricultural_markets"
+    },
+    {
+      "fact": "Matvælaverð í Finnlandi var að meðaltali 11,2% lægra árið 1997 en 1994, síðasta árið fyrir ESB-aðild, vegna verðlækkana framleiðenda og aukinnar samkeppni frá innflutningi; yfir 10% finnskra bænda hættu búskap á fyrstu þremur árum aðildar",
+      "value": "-11,2% matvælaverð; >10% bænda hættu",
+      "year": "1997",
+      "source_url": "https://1997-2001.state.gov/issues/economic/trade_reports/europe98/finland98.html"
+    },
+    {
+      "fact": "Nær allur framleiðendastuðningur á Íslandi (95% af PSE) er bundinn einstökum afurðum (markaðsverðsstuðningur og framleiðslutengdar greiðslur) og heildarstuðningur við landbúnað nam 0,7% af landsframleiðslu 2022–24",
+      "value": "95% afurðabundinn; TSE 0,7% af VLF",
+      "year": "2025",
+      "source_url": "https://www.oecd.org/en/publications/2025/10/agricultural-policy-monitoring-and-evaluation-2025_354e7040/full-report/iceland_f418d854.html"
+    },
+    {
+      "fact": "Magntollar á búvörur hafa að mestu staðið óbreyttir í krónum talið frá 1995 og tollvernd því rýrnað verulega að raunvirði; innflutningur á ostum er kominn í um 10% af ostaneyslu landsmanna",
+      "value": "Magntollar óbreyttir frá 1995",
+      "year": "2020",
+      "source_url": "https://www.bbl.is/frettir/athugasemdir-og-arettingar-um-efnistok-og-nidurstodur-skyrslu-um-throun-tollverndar"
+    }
+  ],
+  "pros": [
+    "Matvælaverð til neytenda myndi að líkindum lækka: verðlag matar og óáfengra drykkja á Íslandi var 43,9% yfir ESB-meðaltali árið 2024 (Eurostat; Samkeppniseftirlitið metur muninn á matvöru um 55%) og reynsla Finnlands sýnir að matvælaverð þar var 11,2% lægra 1997 en 1994 eftir afnám tolla og aukna samkeppni.",
+    "Heildarávinningur neytenda getur vegið þyngra en tap bænda: í Finnlandi var árlegur ábati neytenda af aðild metinn 815–875 milljónir evra á móti 570–600 milljóna evra tapi bænda samkvæmt rannsókn á velferðaráhrifum aðildarinnar.",
+    "Ísland fengi aðgang að greiðslum sameiginlegu landbúnaðarstefnunnar (CAP) og gæti líkt og Finnland og Svíþjóð samið um varanlegan norðurslóða- og harðbýlisstuðning (fyrirmynd í 142. gr. aðildarsamnings Finnlands) þar sem allt landið er norðan 62. breiddargráðu; eldra mat stjórnvalda taldi að framlög ESB auk innlendra mótframlaga gætu numið yfir 5 milljörðum króna á ári.",
+    "Sauðfjárrækt og nautgriparækt stæðu tiltölulega vel að vígi: flatarmáls-, umhverfis- og harðbýlisstuðningur CAP nýtist þessum greinum best samkvæmt bæði eldri greiningu stjórnvalda og nýlegri umfjöllun í Bændablaðinu (2026), og sauðfjárrækt starfar nú þegar að miklu leyti án tollverndar.",
+    "Tollfrjáls aðgangur að innri markaði ESB fyrir útflutning í stað takmarkaðra kvóta í dag (4.000 tonn af skyri, 3.050 tonn af lambakjöti, 500 tonn af smjöri) gæfi vaxtarfæri fyrir íslenskar afurðir með sérstöðu.",
+    "Tollverndin hefur hvort eð er rýrnað að raunvirði (magntollar óbreyttir í krónum frá 1995) og innflutningur vex innan kvóta; aðild myndi knýja fram hagræðingu í afurðavinnslu og skýrari stuðning sem greiddur er beint til bænda fremur en gegnum hærra vöruverð."
+  ],
+  "cons": [
+    "Tollvernd gagnvart ESB-ríkjum félli niður við aðild og afurðaverð til bænda myndi lækka verulega; í Finnlandi féll framleiðendaverð um 40–50% strax árið 1995 þegar landið gekk í ESB.",
+    "Mjólkurframleiðslan er viðkvæmust: opinber verðlagning mjólkur (verðlagsnefnd búvara) legðist af og mjólkurverð til bænda lækkaði; svína-, alifugla- og eggjaframleiðsla nýtur nánast einskis stuðnings í CAP og stæði berskjölduð gagnvart innflutningi.",
+    "Hætta á fækkun búa og byggðaröskun: yfir 10% finnskra bænda hættu búskap á fyrstu þremur árum ESB-aðildar og matvælaiðnaður á Íslandi ætti undir högg að sækja gagnvart frjálsum innflutningi.",
+    "Fæðuöryggi gæti veikst: innlend framleiðsla stendur undir um 90% kjötneyslu og 99% mjólkurneyslu, en Ísland flytur nú þegar inn nær allt korn og meirihluta grænmetis auk aðfanga (áburðar, fóðurs, eldsneytis); minnkandi innlend framleiðsla ykí þessa háðni.",
+    "Sérstaða í búfjárheilbrigði væri í hættu: frjáls innflutningur á hráu kjöti, ógerilsneyddri mjólk og lifandi dýrum ógnar einangraðri sjúkdómastöðu íslenskra búfjárstofna (dæmi um innflutta sjúkdóma eru riða og garnaveiki) og óvíst er hvaða varanlegu undanþágur fengjust í aðildarviðræðum.",
+    "Stuðningskerfið yrði mótað í Brussel í stað búvörusamninga sem sniðnir eru að íslenskum aðstæðum; framlög til CAP fara hlutfallslega lækkandi í fjárlögum ESB og óvissa ríkir um stefnuna eftir 2027, þannig að langtímastuðningur við íslenskan landbúnað yrði háður ákvörðunum þar sem Ísland hefði takmarkað vægi."
+  ],
+  "data_series": [
+    {
+      "name": "Verðlag einkaneyslu heimila á Íslandi (ESB27=100)",
+      "unit": "vísitala, ESB27=100",
+      "source": "Eurostat, prc_ppp_ind (PLI_EU27_2020, E011) — ATH: E011 er einkaneysla í heild, ekki matarkarfan",
+      "points": [
+        {
+          "label": "2014",
+          "value": 125.3
+        },
+        {
+          "label": "2015",
+          "value": 136.1
+        },
+        {
+          "label": "2016",
+          "value": 158.8
+        },
+        {
+          "label": "2017",
+          "value": 174.2
+        },
+        {
+          "label": "2018",
+          "value": 168.5
+        },
+        {
+          "label": "2019",
+          "value": 161.8
+        },
+        {
+          "label": "2020",
+          "value": 142.7
+        },
+        {
+          "label": "2021",
+          "value": 149.8
+        },
+        {
+          "label": "2022",
+          "value": 161.2
+        },
+        {
+          "label": "2023",
+          "value": 157.5
+        },
+        {
+          "label": "2024",
+          "value": 161.7
+        }
+      ]
+    },
+    {
+      "name": "Stuðningur við framleiðendur (%PSE) – Ísland",
+      "unit": "% af brúttótekjum búa",
+      "source": "OECD, Producer Support Estimate (DSD_AGR_POLIND@DF_PSE)",
+      "points": [
+        {
+          "label": "2014",
+          "value": 50.5
+        },
+        {
+          "label": "2015",
+          "value": 57.1
+        },
+        {
+          "label": "2016",
+          "value": 59.7
+        },
+        {
+          "label": "2017",
+          "value": 58.9
+        },
+        {
+          "label": "2018",
+          "value": 57.5
+        },
+        {
+          "label": "2019",
+          "value": 57.3
+        },
+        {
+          "label": "2020",
+          "value": 55.1
+        },
+        {
+          "label": "2021",
+          "value": 50.4
+        },
+        {
+          "label": "2022",
+          "value": 44.5
+        },
+        {
+          "label": "2023",
+          "value": 44.6
+        },
+        {
+          "label": "2024",
+          "value": 51.7
+        }
+      ]
+    },
+    {
+      "name": "Stuðningur við framleiðendur (%PSE) – ESB",
+      "unit": "% af brúttótekjum búa",
+      "source": "OECD, Producer Support Estimate (DSD_AGR_POLIND@DF_PSE)",
+      "points": [
+        {
+          "label": "2014",
+          "value": 17.3
+        },
+        {
+          "label": "2015",
+          "value": 18.6
+        },
+        {
+          "label": "2016",
+          "value": 18.5
+        },
+        {
+          "label": "2017",
+          "value": 17.9
+        },
+        {
+          "label": "2018",
+          "value": 18.8
+        },
+        {
+          "label": "2019",
+          "value": 18.6
+        },
+        {
+          "label": "2020",
+          "value": 18.1
+        },
+        {
+          "label": "2021",
+          "value": 15.9
+        },
+        {
+          "label": "2022",
+          "value": 14.9
+        },
+        {
+          "label": "2023",
+          "value": 17.0
+        },
+        {
+          "label": "2024",
+          "value": 17.2
+        }
+      ]
+    },
+    {
+      "name": "Verðlag einkaneyslu heimila 2024 – samanburður landa (ESB27=100)",
+      "unit": "vísitala, ESB27=100",
+      "source": "Eurostat, prc_ppp_ind (PLI_EU27_2020, E011) — ATH: E011 er einkaneysla í heild, ekki matarkarfan",
+      "points": [
+        {
+          "label": "Sviss",
+          "value": 174.4
+        },
+        {
+          "label": "Ísland",
+          "value": 161.7
+        },
+        {
+          "label": "Danmörk",
+          "value": 143.1
+        },
+        {
+          "label": "Noregur",
+          "value": 124.0
+        },
+        {
+          "label": "Finnland",
+          "value": 123.5
+        },
+        {
+          "label": "Svíþjóð",
+          "value": 115.1
+        },
+        {
+          "label": "ESB27",
+          "value": 100.0
+        }
+      ]
+    }
+  ],
+  "critical_claims": [
+    "Stuðningur við íslenska bændur (Producer Support Estimate) nam 51,7% af brúttótekjum búa árið 2024, samanborið við 17,2% í ESB og 14,0% að meðaltali í OECD (OECD, PSE-gagnagrunnur / Agricultural Policy Monitoring and Evaluation 2025).",
+    "Verðlag matar og óáfengra drykkjarvara á Íslandi var 61,7% yfir meðaltali ESB árið 2024 (vísitala 161,7 þar sem ESB27=100) samkvæmt Eurostat (gagnasafn prc_ppp_ind, liður E011).",
+    "Matvælaverð í Finnlandi var að meðaltali 11,2% lægra árið 1997 en árið 1994, síðasta heila árið fyrir ESB-aðild, samkvæmt skýrslu bandaríska utanríkisráðuneytisins um Finnland (1998 Country Report on Economic Policy and Trade Practices)."
+  ],
+  "sources": [
+    {
+      "title": "Agricultural Policy Monitoring and Evaluation 2025 – Iceland",
+      "url": "https://www.oecd.org/en/publications/2025/10/agricultural-policy-monitoring-and-evaluation-2025_354e7040/full-report/iceland_f418d854.html",
+      "publisher": "OECD",
+      "year": "2025"
+    },
+    {
+      "title": "Producer Support Estimate (PSE) – OECD Data Explorer (DSD_AGR_POLIND@DF_PSE)",
+      "url": "https://data-explorer.oecd.org/vis?lc=en&df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_AGR_POLIND@DF_PSE&df[ag]=OECD.TAD.ARP&df[vs]=1.2",
+      "publisher": "OECD",
+      "year": "2025"
+    },
+    {
+      "title": "Comparative price levels for food, beverages and tobacco (prc_ppp_ind)",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_for_food,_beverages_and_tobacco",
+      "publisher": "Eurostat",
+      "year": "2026"
+    },
+    {
+      "title": "Ræða atvinnuvegaráðherra (Hanna Katrín Friðriksson) við umræðu um fjárlög 2026",
+      "url": "https://www.althingi.is/altext/raeda/157/rad20251203T153733.html",
+      "publisher": "Alþingi",
+      "year": "2025"
+    },
+    {
+      "title": "Búvörusamningar framlengdir",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/06/04/Buvorusamningar-framlengdir",
+      "publisher": "Stjórnarráð Íslands (atvinnuvegaráðuneytið)",
+      "year": "2026"
+    },
+    {
+      "title": "Þingskjal 1338/145: Samningur Íslands og Evrópusambandsins um viðskipti með landbúnaðarvörur",
+      "url": "https://www.althingi.is/altext/145/s/1338.html",
+      "publisher": "Alþingi",
+      "year": "2016"
+    },
+    {
+      "title": "Nýir samningar Íslands og Evrópusambandsins um viðskipti með landbúnaðarvörur",
+      "url": "https://www.skatturinn.is/um-rsk/frettir-og-tilkynningar/nyir-samningar-islands-og-evropusambandsins-um-vidskipti-med-landbunadarvorur",
+      "publisher": "Skatturinn",
+      "year": "2018"
+    },
+    {
+      "title": "Rit LbhÍ nr. 139: Fæðuöryggi á Íslandi",
+      "url": "https://www.stjornarradid.is/library/01--Frettatengt---myndir-og-skrar/ANR/KThJ/F%C3%A6%C3%B0u%C3%B6ryggi%20%C3%A1%20%C3%8Dslandi%20lokask%C3%BDrsla.pdf",
+      "publisher": "Landbúnaðarháskóli Íslands",
+      "year": "2021"
+    },
+    {
+      "title": "Hvað mun ESB aðild þýða fyrir íslenskan landbúnað? (Torfi Jóhannesson)",
+      "url": "https://www.bbl.is/skodun/hvad-mun-esb-adild-thyda-fyrir-islenskan-landbunad",
+      "publisher": "Bændablaðið",
+      "year": "2026"
+    },
+    {
+      "title": "Athugasemdir og áréttingar um efnistök og niðurstöður skýrslu um þróun tollverndar",
+      "url": "https://www.bbl.is/frettir/athugasemdir-og-arettingar-um-efnistok-og-nidurstodur-skyrslu-um-throun-tollverndar",
+      "publisher": "Bændablaðið",
+      "year": "2020"
+    },
+    {
+      "title": "Margföldun innflutnings á unnum mjólkurafurðum",
+      "url": "https://www.bbl.is/frettir/i-deiglunni/margfoldun-innflutnings--a-unnum-mjolkurafurdum",
+      "publisher": "Bændablaðið"
+    },
+    {
+      "title": "20. kafli: ESB-aðild og íslenskur landbúnaður (eldri greining utanríkisráðuneytisins)",
+      "url": "https://www.stjornarradid.is/media/utanrikisraduneyti-media/media/skyrslur/20kafli.pdf",
+      "publisher": "Stjórnarráð Íslands (utanríkisráðuneytið)"
+    },
+    {
+      "title": "Finland: 1998 Country Report on Economic Policy and Trade Practices",
+      "url": "https://1997-2001.state.gov/issues/economic/trade_reports/europe98/finland98.html",
+      "publisher": "U.S. Department of State",
+      "year": "1999"
+    },
+    {
+      "title": "The static welfare effects of the accession to the European Union on the Finnish agricultural markets",
+      "url": "https://www.researchgate.net/publication/228426143_The_static_welfare_effects_of_the_accession_to_the_European_Union_on_the_Finnish_agricultural_markets",
+      "publisher": "ResearchGate (fræðigrein)"
+    },
+    {
+      "title": "The 1995 enlargement of the European Union: The accession of Finland and Sweden",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/STUD/2015/563509/EPRS_STU(2015)563509_EN.pdf",
+      "publisher": "European Parliamentary Research Service (EPRS)",
+      "year": "2015"
+    },
+    {
+      "title": "Tollasamningar – inn- og útflutningur landbúnaðarvara",
+      "url": "https://www.stjornarradid.is/verkefni/atvinnuvegir/landbunadur/inn-og-utflutningur-landbunadarvara/tollasamningar/",
+      "publisher": "Stjórnarráð Íslands"
+    }
+  ]
+}

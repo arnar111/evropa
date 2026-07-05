@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f5f0;
+  --color-paper-2: #efece4;
+  --color-ink: #1a1d23;
+  --color-ink-2: #4b5563;
+  --color-hairline: #ddd7ca;
+  --color-navy: #0b2447;
+  --color-eu: #003399;
+  --color-gold: #b8912f;
+  --color-isred: #c22f3d;
+  --color-moss: #2c6e49;
+
+  --font-display: Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --animate-rise: rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-paper text-ink font-sans antialiased; }
+
+.reveal { opacity: 0; }
+.reveal.in { animation: var(--animate-rise); }
+
+.kicker { @apply text-[11px] font-semibold uppercase tracking-[0.18em] text-gold; }
+
+.chapter-num {
+  @apply font-display text-[64px] leading-none text-ink/8 font-bold select-none;
+}
+
+/* recharts snyrting */
+.recharts-tooltip-cursor { opacity: .35; }
+.recharts-cartesian-axis-tick text { fill: #6b7280; font-size: 11px; }

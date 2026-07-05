@@ -1,0 +1,244 @@
+{
+  "topic": "Ferðaþjónusta",
+  "summary": "Ferðaþjónusta er stærsta einstaka útflutningsgrein Íslands. Samkvæmt bráðabirgðatölum ferðaþjónustureikninga Hagstofunnar nam hlutur greinarinnar 8,7% af landsframleiðslu árið 2024 (8,2% árið 2023) og um 9,9% allra vinnustunda í landinu mátti rekja beint til hennar. Útflutningstekjur greinarinnar voru um 628 milljarðar króna árið 2025, um 32% af heildarútflutningi vöru og þjónustu. Brottfarir erlendra farþega um Keflavíkurflugvöll voru um 2,27 milljónir árið 2025, svipað og metárið 2018 (um 2,3 milljónir). Ísland er þegar aðili að Schengen (frá 2001) og EES, sem tryggir landamæralaus ferðalög, aðgang að sameiginlegum flugmarkaði Evrópu og frjálst flæði vinnuafls — 47% starfsfólks í ferðaþjónustu 2025 var af erlendum uppruna. ESB-aðild myndi því litlu breyta um markaðsaðgang greinarinnar; stærsta breytingin væri möguleikinn á upptöku evru. Gengissveiflur krónunnar hafa reynst greininni dýrar: styrking um 18% árið 2016 rýrði samkeppnishæfni, en gengissveigjanleiki hefur einnig virkað sem höggdeyfir í áföllum, m.a. eftir 2008 og í COVID-faraldrinum þegar farþegum fækkaði úr tæpum 2 milljónum 2019 í 479 þúsund 2020. Alþjóðleg sérfræðingaskýrsla um gjaldmiðlamál (maí 2026) komst ekki að afdráttarlausri niðurstöðu: krónu fylgja sveiflur, áhættuálag og kostnaður fyrir fyrirtæki, en hún hefur gegnt lykilhlutverki í aðlögun hagkerfisins. Fall Play í september 2025 sýndi hve viðkvæmur flugtengjanleiki landsins er, en flugmarkaðurinn er þegar opinn í gegnum EES óháð ESB-aðild. Þjóðaratkvæðagreiðsla um framhald aðildarviðræðna er boðuð 29. ágúst 2026.",
+  "key_facts": [
+    {
+      "fact": "Hlutur ferðaþjónustu í landsframleiðslu var 8,7% árið 2024 samkvæmt bráðabirgðatölum ferðaþjónustureikninga (8,2% árið 2023).",
+      "value": "8,7% af VLF",
+      "year": "2024",
+      "source_url": "https://www.hagstofa.is/utgafur/frettasafn/thjodhagsreikningar/ferdathjonustureikningar-2024/"
+    },
+    {
+      "fact": "Heildarneysla ferðamanna á Íslandi, innlendra og erlendra, var tæpir 870 milljarðar króna árið 2024 og jókst um 6,4% frá fyrra ári.",
+      "value": "870 ma. kr.",
+      "year": "2024",
+      "source_url": "https://www.hagstofa.is/utgafur/frettasafn/thjodhagsreikningar/ferdathjonustureikningar-2024/"
+    },
+    {
+      "fact": "Um 31,8 milljónir vinnustunda árið 2024 mátti rekja beint til ferðaþjónustu, um 9,9% heildarvinnustunda í landinu.",
+      "value": "9,9% vinnustunda",
+      "year": "2024",
+      "source_url": "https://www.hagstofa.is/utgafur/frettasafn/thjodhagsreikningar/ferdathjonustureikningar-2024/"
+    },
+    {
+      "fact": "Útflutningstekjur ferðaþjónustu voru um 628 milljarðar króna árið 2025, um 32% af heildarútflutningi vöru og þjónustu.",
+      "value": "628 ma. kr. / 32% útflutnings",
+      "year": "2025",
+      "source_url": "https://saf.is/um-saf/arsskyrslur/arsskyrsla-2025/arsskyrsla-2025-ferdathjonustuarid/"
+    },
+    {
+      "fact": "Brottfarir erlendra farþega um Keflavíkurflugvöll voru um 2,27 milljónir árið 2025; Bandaríkjamenn voru fjölmennastir, um 662 þúsund (29,2%).",
+      "value": "2,27 milljónir farþega",
+      "year": "2025",
+      "source_url": "https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/ferdathjonusta-i-tolum-samantekt-fyrir-arid-2025"
+    },
+    {
+      "fact": "Metár í komum ferðamanna var 2018 með um 2,3 milljónir brottfara erlendra farþega, um 120.600 fleiri en 2017 (2.195.271).",
+      "value": "2,3 milljónir farþega",
+      "year": "2018",
+      "source_url": "https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/23-milljonir-farthega-2018"
+    },
+    {
+      "fact": "Ísland hefur verið fullgildur aðili að Schengen-svæðinu frá 25. mars 2001; landamæralaus ferðalög til og frá Evrópu breytast ekki við ESB-aðild.",
+      "value": "Schengen-aðili frá 2001",
+      "year": "2001",
+      "source_url": "https://www.humanrights.is/is/mannrettindi-og-island/ymiss-mannrettindi/ferdafrelsi/schengen-samstarfid"
+    },
+    {
+      "fact": "Krónan styrktist um tæp 18% árið 2016 og raungengið var þá 23% hærra en í ársbyrjun 2015, sem rýrði samkeppnishæfni ferðaþjónustunnar.",
+      "value": "18% styrking krónu",
+      "year": "2016",
+      "source_url": "https://www.si.is/frettasafn/styrking-kronunnar-er-ferdamonnum-ad-kenna-eda-thakka"
+    },
+    {
+      "fact": "Flugfélagið Play hætti rekstri 29. september 2025; yfir 18.000 farþegar urðu strandaglópar og um 400 manns misstu vinnuna.",
+      "value": "18.000 strandaglópar, 400 störf",
+      "year": "2025",
+      "source_url": "https://island.is/en/o/transport-authority/news/play-ceases-operations"
+    },
+    {
+      "fact": "Um 31.000 manns störfuðu í einkennandi greinum ferðaþjónustu árið 2025 og 47% starfsfólks var af erlendum uppruna — frjáls för vinnuafls í gegnum EES er greininni lífsnauðsynleg.",
+      "value": "31.000 starfandi, 47% af erlendum uppruna",
+      "year": "2025",
+      "source_url": "https://saf.is/um-saf/arsskyrslur/arsskyrsla-2025/arsskyrsla-2025-ferdathjonustuarid/"
+    }
+  ],
+  "pros": [
+    "Upptaka evru — sem aðeins stendur til boða með ESB-aðild — myndi eyða gengisáhættu gagnvart stærsta viðskiptasvæði greinarinnar. Ferðaþjónustufyrirtæki verðleggja þjónustu og semja við erlendar ferðaskrifstofur eitt til tvö ár fram í tímann og stöðugra rekstrarumhverfi án gengissveiflna myndi auðvelda áætlanagerð (vb.is; evruskýrslan 2026 segir krónu fylgja áhættuálag, óvissu og kostnað fyrir fyrirtæki og heimili).",
+    "Snörp styrking krónunnar 2016–2019 (tæp 18% árið 2016, raungengi 23% hærra en í ársbyrjun 2015) rýrði samkeppnishæfni ferðaþjónustunnar og gerði Ísland að einum dýrasta áfangastað heims; innan evrusvæðis gæti slík einhliða innlend gengisstyrking ekki átt sér stað og verðlag gagnvart evrópskum ferðamönnum yrði fyrirsjáanlegra.",
+    "Evruskýrslan (maí 2026) bendir á að evran gæti skilað ávinningi í viðskiptum og fjármögnun; lægri vextir og fjármagnskostnaður skipta miklu fyrir fjármagnsfrekar greinar á borð við hótelbyggingar og flugrekstur, en afkoma ferðaþjónustufyrirtækja dróst saman um 54,6% árið 2024 í hávaxtaumhverfi krónunnar.",
+    "Sem ESB-ríki fengi Ísland atkvæðisrétt um reglur sem móta flug- og ferðamarkað Evrópu (t.d. ETS-losunarkerfið, reglur um farþegaréttindi og sjálfbærni flugeldsneytis), sem nú eru innleiddar í gegnum EES án formlegs atkvæðavægis Íslands — reglur sem ráða miklu um tengjanleika og kostnað eyríkis sem er algjörlega háð flugi."
+  ],
+  "cons": [
+    "Mikilvægustu Evróputengsl ferðaþjónustunnar eru þegar tryggð utan ESB: Schengen-aðild frá 2001 tryggir landamæralaus ferðalög, EES-samningurinn veitir fullan aðgang að innri flugmarkaði Evrópu og frjálsa för vinnuafls (47% starfsfólks greinarinnar af erlendum uppruna 2025) — ESB-aðild bætir litlu við markaðsaðgang greinarinnar.",
+    "Sveigjanlegt gengi krónunnar hefur virkað sem höggdeyfir fyrir sveiflukennda grein: gengisfall eftir 2008 gerði Ísland ódýrara og studdi vöxt ferðamanna úr um hálfri milljón 2010 í 2,3 milljónir 2018, og evruskýrslan (2026) segir krónuna hafa gegnt lykilhlutverki í aðlögun hagkerfisins í stórum áföllum á borð við COVID (farþegar úr 1.986 þúsund 2019 í 479 þúsund 2020).",
+    "Með evru færðist aðlögun í niðursveiflu af genginu yfir á laun og störf; forsvarsmenn hótelgeirans telja ESB-aðild og evru slæma fyrir hótel þar sem laun á íslenskum hótelum eru há í alþjóðlegum samanburði og minni sveigjanleiki í gengismálum gæti þrýst á uppsagnir (mbl.is, júlí 2026).",
+    "Hagsveifla Íslands er drifin af sveiflukenndum auðlindagreinum (ferðaþjónustu og sjávarútvegi) og er ekki í takt við evrusvæðið; sameiginleg peningastefna gæti því hentað illa og evruskýrslan (2026) telur evru ekki leysa undirliggjandi vanda hagkerfisins nema með strangari aga í ríkisfjármálum og breytingum á vinnumarkaði.",
+    "Ísland hefur sjaldnast uppfyllt Maastricht-skilyrðin fyrir upptöku evru (best 3 af 5 skilyrðum árið 2025 og staðan hefur versnað síðan); evran kæmi hvorki sjálfkrafa né fljótt með aðild og ávinningur ferðaþjónustunnar af gengisstöðugleika yrði því óviss og fjarlægur."
+  ],
+  "data_series": [
+    {
+      "name": "Brottfarir erlendra farþega um Keflavíkurflugvöll",
+      "unit": "þúsund farþegar",
+      "source": "Ferðamálastofa / Isavia",
+      "points": [
+        { "label": "2015", "value": 1262 },
+        { "label": "2016", "value": 1768 },
+        { "label": "2017", "value": 2195 },
+        { "label": "2018", "value": 2316 },
+        { "label": "2019", "value": 1986 },
+        { "label": "2020", "value": 479 },
+        { "label": "2021", "value": 688 },
+        { "label": "2022", "value": 1697 },
+        { "label": "2023", "value": 2214 },
+        { "label": "2024", "value": 2261 },
+        { "label": "2025", "value": 2270 }
+      ]
+    },
+    {
+      "name": "Hlutur ferðaþjónustu í landsframleiðslu",
+      "unit": "% af VLF",
+      "source": "Hagstofa Íslands, ferðaþjónustureikningar",
+      "points": [
+        { "label": "2016–2019 (meðaltal)", "value": 8.2 },
+        { "label": "2023", "value": 8.2 },
+        { "label": "2024", "value": 8.7 }
+      ]
+    },
+    {
+      "name": "Útflutningstekjur ferðaþjónustu og hlutur af útflutningi",
+      "unit": "ma. kr. (hlutfall í sviga: 32% 2025)",
+      "source": "SAF / Hagstofa Íslands",
+      "points": [
+        { "label": "2025", "value": 628 }
+      ]
+    }
+  ],
+  "critical_claims": [
+    "Hlutur ferðaþjónustu í landsframleiðslu var 8,7% árið 2024 samkvæmt bráðabirgðaniðurstöðum ferðaþjónustureikninga Hagstofu Íslands (frétt „Ferðaþjónustureikningar 2024“); árið 2023 var hlutfallið 8,2%. Fyrstu bráðabirgðatölur (febrúar 2025) sögðu 8,1% en voru síðar uppfærðar í 8,7%.",
+    "Útflutningstekjur ferðaþjónustu voru 628 milljarðar króna árið 2025, um 32% af heildarútflutningi vöru og þjónustu (1.988 ma. kr.), samkvæmt ársskýrslu SAF um ferðaþjónustuárið 2025, byggt á tölum Hagstofu Íslands.",
+    "Brottfarir erlendra farþega um Keflavíkurflugvöll voru um 2.261 þúsund árið 2024 og um 2,27 milljónir árið 2025 samkvæmt talningum Ferðamálastofu og Isavia; metið frá 2018 er um 2.316 þúsund (2,3 milljónir, 120.600 fleiri en 2017)."
+  ],
+  "sources": [
+    {
+      "title": "Ferðaþjónustureikningar 2024",
+      "url": "https://www.hagstofa.is/utgafur/frettasafn/thjodhagsreikningar/ferdathjonustureikningar-2024/",
+      "publisher": "Hagstofa Íslands",
+      "year": "2025"
+    },
+    {
+      "title": "Hluti ferðaþjónustu í landsframleiðslu 2024",
+      "url": "https://hagstofa.is/utgafur/frettasafn/thjodhagsreikningar/hluti-ferdathjonustu-i-landsframleidslu-2024/",
+      "publisher": "Hagstofa Íslands",
+      "year": "2025"
+    },
+    {
+      "title": "The share of tourism in GDP 8.1% in 2024",
+      "url": "https://statice.is/publications/news-archive/national-accounts/share-of-tourism-in-gdp-2024/",
+      "publisher": "Statistics Iceland",
+      "year": "2025"
+    },
+    {
+      "title": "Ferðaþjónusta í tölum – Samantekt fyrir árið 2025",
+      "url": "https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/ferdathjonusta-i-tolum-samantekt-fyrir-arid-2025",
+      "publisher": "Ferðamálastofa",
+      "year": "2026"
+    },
+    {
+      "title": "2,3 milljónir erlendra farþega 2018",
+      "url": "https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/23-milljonir-farthega-2018",
+      "publisher": "Ferðamálastofa",
+      "year": "2019"
+    },
+    {
+      "title": "Tæplega 700 þúsund erlendir farþegar 2021",
+      "url": "https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/taeplega-700-thusund-erlendir-farthegar-2021",
+      "publisher": "Ferðamálastofa",
+      "year": "2022"
+    },
+    {
+      "title": "Ferðaþjónusta í tölum – janúar 2024: Samantekt fyrir árið 2023",
+      "url": "https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/ferdathjonusta-i-tolum-januar-2024-samantekt-fyrir-arid-2023",
+      "publisher": "Ferðamálastofa",
+      "year": "2024"
+    },
+    {
+      "title": "Heildarfjöldi erlendra farþega",
+      "url": "https://www.ferdamalastofa.is/is/gogn/fjoldi-ferdamanna/heildarfjoldi-erlendra-ferdamanna",
+      "publisher": "Ferðamálastofa",
+      "year": "2026"
+    },
+    {
+      "title": "Ársskýrsla 2025 – Ferðaþjónustuárið",
+      "url": "https://saf.is/um-saf/arsskyrslur/arsskyrsla-2025/arsskyrsla-2025-ferdathjonustuarid/",
+      "publisher": "Samtök ferðaþjónustunnar (SAF)",
+      "year": "2026"
+    },
+    {
+      "title": "Styrking krónunnar er ferðamönnum að kenna (eða þakka)",
+      "url": "https://www.si.is/frettasafn/styrking-kronunnar-er-ferdamonnum-ad-kenna-eda-thakka",
+      "publisher": "Samtök iðnaðarins",
+      "year": "2016"
+    },
+    {
+      "title": "Evruskýrslan án skýrrar niðurstöðu",
+      "url": "https://www.mbl.is/frettir/innlent/2026/05/30/evruskyrslan_an_skyrrar_nidurstodu/",
+      "publisher": "mbl.is",
+      "year": "2026"
+    },
+    {
+      "title": "Íslensk þýðing á samantekt skýrslu um valkosti Íslands í gjaldmiðlamálum komin út",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/06/30/Islensk-thyding-a-samantekt-skyrslu-um-valkosti-Islands-i-gjaldmidlamalum-komin-ut",
+      "publisher": "Stjórnarráð Íslands (fjármála- og efnahagsráðuneytið)",
+      "year": "2026"
+    },
+    {
+      "title": "ESB-aðild væri slæm fyrir hótel",
+      "url": "https://www.mbl.is/frettir/innlent/2026/07/02/esb_adild_vaeri_slaem_fyrir_hotel/",
+      "publisher": "mbl.is",
+      "year": "2026"
+    },
+    {
+      "title": "Ísland sjaldnast uppfyllt upptökuskilyrði fyrir evru",
+      "url": "https://www.visir.is/g/20262896165d/island-sjaldnast-uppfyllt-upptokuskilyrdi-fyrir-evru",
+      "publisher": "Vísir",
+      "year": "2026"
+    },
+    {
+      "title": "Mestu áhrifin vegna upptöku evru",
+      "url": "https://vb.is/frettir/mestu-ahrifin-vegna-upptoku-evru/",
+      "publisher": "Viðskiptablaðið",
+      "year": "2026"
+    },
+    {
+      "title": "Play ceases operations",
+      "url": "https://island.is/en/o/transport-authority/news/play-ceases-operations",
+      "publisher": "Samgöngustofa / Island.is",
+      "year": "2025"
+    },
+    {
+      "title": "PLAY Airlines shuts down, cancels all flights",
+      "url": "https://www.aerotime.aero/articles/iceland-play-airlines-ceases-operations",
+      "publisher": "AeroTime",
+      "year": "2025"
+    },
+    {
+      "title": "Schengen samstarfið",
+      "url": "https://www.humanrights.is/is/mannrettindi-og-island/ymiss-mannrettindi/ferdafrelsi/schengen-samstarfid",
+      "publisher": "Mannréttindaskrifstofa Íslands",
+      "year": ""
+    },
+    {
+      "title": "John Strickland: Icelandair þarf að vera snjallt þegar nýjar þotur breyta leiknum",
+      "url": "https://www.visir.is/g/20262898813d/john-strickland-icelandair-tharf-ad-vera-snjallt-thegar-nyjar-thotur-breyta-leiknum",
+      "publisher": "Vísir",
+      "year": "2026"
+    },
+    {
+      "title": "Já eða nei? Fáðu skýr svör um þjóðaratkvæðagreiðsluna 29. ágúst 2026",
+      "url": "https://jaedanei.is/",
+      "publisher": "jaedanei.is",
+      "year": "2026"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "topic": "Fjármálaþjónusta, tækni og nýsköpun",
+  "summary": "Fjármagnskostnaður er sá þáttur þar sem munur á Íslandi og evrusvæðinu er hvað mestur. Um mitt ár 2026 eru meginvextir Seðlabanka Íslands 7,75% en innlánsvextir Evrópska seðlabankans 2,25%. Meðalvextir nýrra íbúðalána á evrusvæðinu voru 3,37% í febrúar 2026 en óverðtryggðir breytilegir íbúðalánavextir íslensku bankanna eru um og yfir 9% (Arion banki 9,19% í mars 2026). Vaxtamunur stóru bankanna þriggja (2,9–3,1%) er nær tvöfalt meiri en hjá norrænum bönkum af sambærilegri stærð (1,6%). Alþjóðlegur sérfræðihópur undir forystu Catherine Mann komst að þeirri niðurstöðu í maí 2026 að kostnaður af krónunni væri verulegur og líklega meiri en ábatinn og að gengissveiflur magni fremur en mildi hagsveiflur. Á móti kemur að Ísland hefur þegar aðgang að innri markaði fjármálaþjónustu, Horizon Europe og Erasmus+ í gegnum EES-samninginn: íslenskir aðilar fengu um 20 milljarða króna úr Horizon 2020 með um 20% árangurshlutfalli (meðaltal þátttökulanda 12%). Bein erlend fjárfesting hefur einnig vaxið utan ESB — nettóinnflæði fór úr 401 milljón dala 2021 í 2.833 milljónir dala 2024 (8,5% af VLF) — og tækni- og hugverkaiðnaður varð árið 2025 stærri útflutningsgrein en sjávarútvegur með 369 milljarða króna útflutningstekjur. Sala Kerecis til Coloplast fyrir allt að 1,3 milljarða dala 2023 sýnir að íslensk nýsköpun laðar að erlent fjármagn þrátt fyrir krónuna. Reynslan af fjármagnshöftum 2008–2017 og gengisáhætta krónunnar eru þó enn fælingarþættir fyrir fjárfesta. Evruupptaka, sem fylgt gæti ESB-aðild að uppfylltum Maastricht-skilyrðum, myndi eyða þeirri áhættu — en verðbólga (5,2% í janúar 2026) er enn langt yfir viðmiðum og aðild ein og sér tryggir hvorki evru né lægri vexti sjálfkrafa.",
+  "key_facts": [
+    {
+      "fact": "Meginvextir Seðlabanka Íslands voru hækkaðir í 7,75% í maí 2026 á meðan innlánsvextir Evrópska seðlabankans voru 2,25% (frá 17. júní 2026) — munur upp á 5,5 prósentustig.",
+      "value": "7,75% vs 2,25%",
+      "year": "2026",
+      "source_url": "https://tradingeconomics.com/iceland/interest-rate"
+    },
+    {
+      "fact": "Meðalvextir (composite cost-of-borrowing) nýrra íbúðalána á evrusvæðinu voru 3,37% og nýrra fyrirtækjalána 3,51% í febrúar 2026.",
+      "value": "3,37% (íbúðalán) / 3,51% (fyrirtækjalán)",
+      "year": "2026",
+      "source_url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2604~a265e5863d.en.html"
+    },
+    {
+      "fact": "Óverðtryggðir íbúðalánavextir með breytilegum vöxtum hjá Arion banka hækkuðu í 9,19% í mars 2026 — nær þrefalt hærri en meðalvextir íbúðalána á evrusvæðinu.",
+      "value": "9,19%",
+      "year": "2026",
+      "source_url": "https://www.visir.is/g/20262858896d/bankarnir-byrjadir-ad-haekka-vexti"
+    },
+    {
+      "fact": "Vaxtamunur stóru íslensku bankanna þriggja var 2,9–3,1% árið 2024, samanborið við um 1,6% hjá norrænum bönkum af svipaðri stærð og 0,9% hjá stærri norrænum bönkum.",
+      "value": "2,9–3,1% vs 1,6%",
+      "year": "2024",
+      "source_url": "https://www.thordursnaer.is/p/eru-bankar-alv-ru-undir-lamandi-slands-lagi"
+    },
+    {
+      "fact": "Nettóinnflæði beinnar erlendrar fjárfestingar (FDI) til Íslands var 2.833 milljónir Bandaríkjadala árið 2024, eða um 8,5% af vergri landsframleiðslu — hæsta hlutfall frá losun hafta.",
+      "value": "2.833 m USD (8,5% af VLF)",
+      "year": "2024",
+      "source_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.CD.WD?locations=IS"
+    },
+    {
+      "fact": "Coloplast keypti Kerecis fyrir allt að 1,3 milljarða Bandaríkjadala árið 2023 — stærsta sala á íslensku nýsköpunarfyrirtæki fram að því; kaupin kláruðust 31. ágúst 2023.",
+      "value": "1,3 mrð USD",
+      "year": "2023",
+      "source_url": "https://www.globenewswire.com/news-release/2023/07/07/2700910/0/en/Coloplast-A-S-Announcement-no-03-2023-Coloplast-announces-agreement-to-acquire-Kerecis-and-raises-long-term-growth-expectations.html"
+    },
+    {
+      "fact": "Íslenskir aðilar fengu um 20 milljarða króna í styrki úr Horizon 2020 (2014–2020) í gegnum EES-aðild; árangurshlutfall íslenskra umsókna var um 20% samanborið við um 12% meðaltal þátttökulanda.",
+      "value": "~20 ma.kr., 20% árangurshlutfall",
+      "year": "2014–2020",
+      "source_url": "https://www.rannis.is/frettir/islenskir-visindamenn-eru-framurskarandi"
+    },
+    {
+      "fact": "Landskrifstofa Erasmus+ á Íslandi (Rannís) úthlutar yfir 16 milljónum evra árið 2026 til náms, þjálfunar og samstarfs — Ísland tekur fullan þátt í áætluninni í gegnum EES.",
+      "value": ">16 m EUR",
+      "year": "2026",
+      "source_url": "https://island.is/en/o/rannis/news/erasmus-call-2026-in-open"
+    },
+    {
+      "fact": "Fjármagnshöft voru í gildi á Íslandi frá október 2008 til mars 2017; við losun þeirra samdi Seðlabankinn um kaup á aflandskrónum fyrir nærri 90 milljarða króna á genginu 137,5 kr. á evru.",
+      "value": "8,5 ár (2008–2017)",
+      "year": "2017",
+      "source_url": "https://www.loc.gov/item/global-legal-monitor/2017-05-16/iceland-central-bank-eases-currency-restrictions-ends-financial-crisis-capital-controls/"
+    },
+    {
+      "fact": "Útflutningstekjur tækni- og hugverkaiðnaðar námu 369 milljörðum króna árið 2025 (18% af heildarútflutningstekjum) og fóru í fyrsta sinn fram úr sjávarútvegi; greinin hefur vaxið úr 64 milljörðum árið 2010.",
+      "value": "369 ma.kr.",
+      "year": "2025",
+      "source_url": "https://www.visir.is/g/20262850983d/ut-flutnings-tekjur-taekni-og-hugverkaidnadar-haerri-en-i-sjavar-ut-vegi-i-fyrsta-sinn"
+    }
+  ],
+  "pros": [
+    "Vaxtamunurinn við evrusvæðið er mikill og viðvarandi: meginvextir eru 7,75% á Íslandi en 2,25% hjá ECB (2026) og íbúðalánavextir nær þrefalt hærri (um 9,2% vs 3,37%). Evruupptaka í kjölfar aðildar myndi að mati alþjóðlegs sérfræðihóps (Mann-skýrslan, maí 2026) skila lægri vöxtum, minni viðskiptakostnaði og betri aðgangi að fjármálamörkuðum.",
+    "Sérfræðihópur fjármálaráðuneytisins undir forystu Catherine Mann (fyrrv. aðalhagfræðings OECD) komst að þeirri niðurstöðu í maí 2026 að kostnaður af krónunni væri verulegur og líklega meiri en ábatinn og að gengissveiflur krónunnar magni fremur en mildi hagsveiflur — sem styður aðild að stærra myntsvæði.",
+    "Gjaldmiðilsáhætta og minning um fjármagnshöft 2008–2017 fæla erlenda fjárfesta frá; evra myndi eyða gengisáhættu gagnvart stærsta viðskiptasvæðinu og útiloka í reynd endurtekningu hafta, sem myndi styrkja trúverðugleika Íslands sem fjárfestingarlands.",
+    "Vaxtamunur íslensku bankanna (2,9–3,1%) er nær tvöfalt meiri en norrænna banka af sambærilegri stærð (1,6%). Með ESB-aðild og evru féllu bankarnir undir bankabandalag ESB og samkeppni erlendra banka á heimamarkaði yrði raunhæfari, sem gæti þrýst kjörum til heimila og fyrirtækja niður.",
+    "Íslensk nýsköpunarfyrirtæki (Kerecis, Controlant, CCP, Alvotech) sækja vöxt sinn og fjármagn að langmestu leyti erlendis; evra og full ESB-aðild myndi lækka fjármögnunarkostnað þeirra, einfalda verðlagningu í evrum og gefa Íslandi atkvæðisrétt um mótun rannsókna- og nýsköpunaráætlana sem landið tekur nú þátt í án formlegra áhrifa."
+  ],
+  "cons": [
+    "Ísland hefur nú þegar nær fullan aðgang að þeim ávinningi sem mestu skiptir á þessu sviði í gegnum EES: innri markaði fjármálaþjónustu, Horizon Europe (fyrst tengdra ríkja 2021 ásamt Noregi) og Erasmus+ (yfir 16 m evra úthlutun 2026). Viðbótarávinningur af fullri aðild er því takmarkaður umfram núverandi stöðu.",
+    "ESB-aðild tryggir hvorki evru né lægri vexti sjálfkrafa: Ísland uppfyllir ekki Maastricht-skilyrðin (verðbólga 5,2% í janúar 2026 og stýrivextir 7,75%) og greining Íslandsbanka (apríl 2026) bendir á að lánakjör og vöruframboð fjármálafyrirtækja breytist ekki sjálfkrafa við aðild eða evruupptöku.",
+    "Sveigjanlegt gengi krónunnar auðveldaði aðlögun eftir hrunið 2008 þegar gengisfall studdi útflutning og ferðaþjónustu; með evru þyrfti aðlögun að áföllum að fara í gegnum laun og atvinnustig, og Mann-skýrslan sjálf setur umbætur á vinnumarkaði og strangt aðhald í ríkisfjármálum sem forsendu farsællar evruaðildar.",
+    "Skyndileg vaxtalækkun við evruupptöku gæti hækkað eignaverð: skýrsla sem RÚV fjallaði um í júní 2026 varar við því að lægri vextir og aukin erlend eftirspurn eftir íslenskum eignum gætu þrýst húsnæðisverði upp.",
+    "Hátt vaxtastig banka skýrist ekki eingöngu af krónunni: arðsemi eigin fjár stóru bankanna þriggja (10,7% árið 2022, 10,9–12,2% árið 2024) er yfir norrænum samanburðarbönkum (9,6%), og innlendar álögur (bankaskattur, eiginfjárkröfur) eru pólitískar ákvarðanir sem ESB-aðild breytir ekki sjálfkrafa.",
+    "Bein erlend fjárfesting og tækniútflutningur vaxa nú þegar hratt utan ESB: FDI-nettóinnflæði sjöfaldaðist 2021–2024 (úr 401 í 2.833 m USD) og útflutningstekjur tækni- og hugverkaiðnaðar tvöfölduðust á fimm árum í 369 ma.kr. 2025 — stærstu sölur íslenskra nýsköpunarfyrirtækja (Kerecis 2023, CCP 2018) urðu innan EES-rammans."
+  ],
+  "data_series": [
+    {
+      "name": "Meginvextir Seðlabanka Íslands",
+      "unit": "%",
+      "source": "Seðlabanki Íslands / mbl.is / Trading Economics",
+      "points": [
+        { "label": "árslok 2021", "value": 2.0 },
+        { "label": "árslok 2022", "value": 6.0 },
+        { "label": "árslok 2023", "value": 9.25 },
+        { "label": "árslok 2024", "value": 8.5 },
+        { "label": "árslok 2025", "value": 7.25 },
+        { "label": "júlí 2026", "value": 7.75 }
+      ]
+    },
+    {
+      "name": "Innlánsvextir Evrópska seðlabankans (deposit facility)",
+      "unit": "%",
+      "source": "Evrópski seðlabankinn (ECB), key interest rates",
+      "points": [
+        { "label": "árslok 2021", "value": -0.5 },
+        { "label": "árslok 2022", "value": 2.0 },
+        { "label": "árslok 2023", "value": 4.0 },
+        { "label": "árslok 2024", "value": 3.0 },
+        { "label": "árslok 2025", "value": 2.0 },
+        { "label": "júlí 2026", "value": 2.25 }
+      ]
+    },
+    {
+      "name": "Bein erlend fjárfesting á Íslandi, nettóinnflæði (neikvæð gildi 2016–2020 endurspegla m.a. uppgjör slitabúa og losun hafta)",
+      "unit": "milljónir USD",
+      "source": "World Bank, BX.KLT.DINV.CD.WD (Ísland)",
+      "points": [
+        { "label": "2014", "value": 767 },
+        { "label": "2015", "value": 1146 },
+        { "label": "2016", "value": -1066 },
+        { "label": "2017", "value": -6999 },
+        { "label": "2018", "value": -623 },
+        { "label": "2019", "value": -556 },
+        { "label": "2020", "value": -878 },
+        { "label": "2021", "value": 401 },
+        { "label": "2022", "value": 1383 },
+        { "label": "2023", "value": 1890 },
+        { "label": "2024", "value": 2833 }
+      ]
+    },
+    {
+      "name": "Vextir nýrra íbúðalána 2026: Ísland (óverðtryggt, breytilegt, Arion banki mars 2026) vs evrusvæðið (meðalvextir nýrra íbúðalána feb. 2026)",
+      "unit": "%",
+      "source": "Vísir (mars 2026); ECB euro area bank interest rate statistics (feb. 2026)",
+      "points": [
+        { "label": "Ísland", "value": 9.19 },
+        { "label": "Evrusvæðið", "value": 3.37 }
+      ]
+    }
+  ],
+  "critical_claims": [
+    "Meginvextir Seðlabanka Íslands voru hækkaðir í 7,75% í maí 2026 en innlánsvextir Evrópska seðlabankans voru 2,25% frá 17. júní 2026 — vaxtamunur 5,5 prósentustig (heimildir: Trading Economics/Seðlabanki Íslands; ECB Monetary policy decisions 11. júní 2026).",
+    "Meðalvextir nýrra íbúðalána á evrusvæðinu voru 3,37% í febrúar 2026 (ECB, Euro area bank interest rate statistics February 2026) en óverðtryggðir breytilegir íbúðalánavextir Arion banka fóru í 9,19% í mars 2026 (Vísir, 'Bankarnir byrjaðir að hækka vexti').",
+    "Nettóinnflæði beinnar erlendrar fjárfestingar til Íslands var 2.833 milljónir Bandaríkjadala árið 2024, eða um 8,5% af VLF (World Bank, vísar BX.KLT.DINV.CD.WD og BX.KLT.DINV.WD.GD.ZS)."
+  ],
+  "sources": [
+    {
+      "title": "Stýrivextir Seðlabankans óbreyttir",
+      "url": "https://www.mbl.is/frettir/innlent/2026/02/04/styrivextir_sedlabankans_obreyttir/",
+      "publisher": "mbl.is",
+      "year": "2026"
+    },
+    {
+      "title": "Iceland Interest Rate",
+      "url": "https://tradingeconomics.com/iceland/interest-rate",
+      "publisher": "Trading Economics",
+      "year": "2026"
+    },
+    {
+      "title": "Euro area bank interest rate statistics: February 2026",
+      "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2604~a265e5863d.en.html",
+      "publisher": "Evrópski seðlabankinn (ECB)",
+      "year": "2026"
+    },
+    {
+      "title": "Monetary policy decisions, 11 June 2026",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html",
+      "publisher": "Evrópski seðlabankinn (ECB)",
+      "year": "2026"
+    },
+    {
+      "title": "Bankarnir byrjaðir að hækka vexti",
+      "url": "https://www.visir.is/g/20262858896d/bankarnir-byrjadir-ad-haekka-vexti",
+      "publisher": "Vísir",
+      "year": "2026"
+    },
+    {
+      "title": "Eru bankarnir í alvöru undir lamandi „Íslandsálagi“?",
+      "url": "https://www.thordursnaer.is/p/eru-bankar-alv-ru-undir-lamandi-slands-lagi",
+      "publisher": "Þórður Snær Júlíusson (Substack)",
+      "year": "2024"
+    },
+    {
+      "title": "Samanburður á verðlagningu fasteignalána á Íslandi og í nágrannalöndunum",
+      "url": "https://www.sff.is/frettir-og-greinar/samanburdur-a-verdlagningu-fasteignalana-a-islandi-og-i-nagrannalondunum",
+      "publisher": "Samtök fyrirtækja í fjármálaþjónustu (SFF)"
+    },
+    {
+      "title": "Foreign direct investment, net inflows (BoP, current US$) – Iceland",
+      "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.CD.WD?locations=IS",
+      "publisher": "World Bank",
+      "year": "2025"
+    },
+    {
+      "title": "Foreign direct investment (FDI) in Iceland – International Trade Portal",
+      "url": "https://www.lloydsbanktrade.com/en/market-potential/iceland/investment",
+      "publisher": "Lloyds Bank Trade Portal",
+      "year": "2025"
+    },
+    {
+      "title": "Coloplast announces agreement to acquire Kerecis and raises long-term growth expectations",
+      "url": "https://www.globenewswire.com/news-release/2023/07/07/2700910/0/en/Coloplast-A-S-Announcement-no-03-2023-Coloplast-announces-agreement-to-acquire-Kerecis-and-raises-long-term-growth-expectations.html",
+      "publisher": "Coloplast / GlobeNewswire",
+      "year": "2023"
+    },
+    {
+      "title": "Eve Online maker CCP Games sells to Black Desert Online's Pearl Abyss for $425 million",
+      "url": "https://venturebeat.com/games/black-desert-online-creator-pearl-abyss-acquires-eve-online-maker-ccp-games-for-425-million/",
+      "publisher": "VentureBeat / GamesBeat",
+      "year": "2018"
+    },
+    {
+      "title": "Iceland: Central Bank Eases Currency Restrictions, Ends Financial Crisis Capital Controls",
+      "url": "https://www.loc.gov/item/global-legal-monitor/2017-05-16/iceland-central-bank-eases-currency-restrictions-ends-financial-crisis-capital-controls/",
+      "publisher": "Library of Congress",
+      "year": "2017"
+    },
+    {
+      "title": "Iceland Ends Capital Controls From 2008 Financial Crisis",
+      "url": "https://fortune.com/2017/03/12/iceland-capital-controls-crisis-economy/",
+      "publisher": "Fortune",
+      "year": "2017"
+    },
+    {
+      "title": "Íslenskir vísindamenn eru framúrskarandi (árangur Íslands í Horizon 2020)",
+      "url": "https://www.rannis.is/frettir/islenskir-visindamenn-eru-framurskarandi",
+      "publisher": "Rannís"
+    },
+    {
+      "title": "Ársskýrsla Rannís – rannsókna- og nýsköpunarsvið",
+      "url": "https://arsskyrsla.rannis.is/rannsokna-og-nyskopunarsvid",
+      "publisher": "Rannís",
+      "year": "2025"
+    },
+    {
+      "title": "Erasmus+ call 2026 in open",
+      "url": "https://island.is/en/o/rannis/news/erasmus-call-2026-in-open",
+      "publisher": "Rannís / Ísland.is",
+      "year": "2025"
+    },
+    {
+      "title": "International cooperation with Iceland in research and innovation",
+      "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/europe-world/international-cooperation/association-horizon-europe/iceland_en",
+      "publisher": "Framkvæmdastjórn ESB",
+      "year": "2024"
+    },
+    {
+      "title": "Kostnaður af krónu líklega meiri en ábatinn (skýrsla sérfræðihóps um valkosti Íslands í gjaldmiðlamálum)",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/05/29/Kostnadur-af-kronu-liklega-meiri-en-abatinn",
+      "publisher": "Stjórnarráð Íslands (fjármála- og efnahagsráðuneytið)",
+      "year": "2026"
+    },
+    {
+      "title": "EU Membership Could Push Up Housing Prices in Iceland",
+      "url": "https://www.icelandreview.com/news/eu-membership-could-push-up-housing-prices-in-iceland/",
+      "publisher": "Iceland Review",
+      "year": "2026"
+    },
+    {
+      "title": "Þjóðaratkvæðagreiðsla um framhald aðildarviðræðna boðuð 29. ágúst",
+      "url": "https://www.ruv.is/frettir/innlent/2026-03-06-thjodaratkvaedagreidsla-um-framhald-adildarvidraedna-bodud-29-agust-468929",
+      "publisher": "RÚV",
+      "year": "2026"
+    },
+    {
+      "title": "Þýðir aðild betri lánakjör á Íslandi?",
+      "url": "https://www.mbl.is/frettir/innlent/2026/04/12/thydir_adild_betri_lanakjor_a_islandi/",
+      "publisher": "mbl.is",
+      "year": "2026"
+    },
+    {
+      "title": "Útflutningstekjur tækni- og hugverkaiðnaðar hærri en í sjávarútvegi í fyrsta sinn",
+      "url": "https://www.visir.is/g/20262850983d/ut-flutnings-tekjur-taekni-og-hugverkaidnadar-haerri-en-i-sjavar-ut-vegi-i-fyrsta-sinn",
+      "publisher": "Vísir",
+      "year": "2026"
+    }
+  ]
+}
