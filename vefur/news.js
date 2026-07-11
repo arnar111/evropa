@@ -1,8 +1,32 @@
 // Fréttavakt — þessi skrá er uppfærð sjálfvirkt á hverjum degi.
 // Sniðið: window.__NEWS__ = { updated: "ÁÁÁÁ-MM-DD", items: [{date, title, summary, source, url, tag}] }
 window.__NEWS__ = {
-  updated: "2026-07-05",
+  updated: "2026-07-11",
   items: [
+    {
+      date: "2026-07-09",
+      title: "Holland: sameiginleg fiskveiðistefna ESB ófrávíkjanleg í viðræðum",
+      summary: "Rob Jetten forsætisráðherra fékk samþykkta tillögu í hollenska þinginu, með 146 atkvæðum af 150, um að sameiginleg fiskveiðistefna ESB — þ.m.t. reglur um aðgang að fiskistofnum — verði óaðskiljanlegur hluti aðildarviðræðna.",
+      source: "mbl.is",
+      url: "https://www.mbl.is/frettir/innlent/2026/07/09/fiskveidistefna_esb_ofravikjanleg/",
+      tag: "Sjávarútvegur"
+    },
+    {
+      date: "2026-07-05",
+      title: "Þorgerður Katrín: ESB-aðild gæti styrkt stöðu íslenskra bænda",
+      summary: "Í hlaðvarpi Eyjunnar segir utanríkisráðherra að lægri fjármagnskostnaður með tengingu við evru og sérlausnir fyrir landbúnað norðan 62. breiddargráðu gætu gagnast bændum og eflt nýliðun í greininni.",
+      source: "DV",
+      url: "https://www.dv.is/eyjan/2026/07/03/thorgerdur-katrin-gunnarsdottir-adild-ad-esb-getur-styrkt-stodu-islenskra-baenda",
+      tag: "Landbúnaður"
+    },
+    {
+      date: "2026-06-26",
+      title: "Verðbólga mælist 5,2% í júní",
+      summary: "Vísitala neysluverðs hækkaði um 0,94% milli mánaða og ársverðbólga mældist 5,2% í júní samkvæmt Hagstofunni; flugfargjöld til útlanda hækkuðu um 20,1%.",
+      source: "Hagstofa Íslands",
+      url: "https://hagstofa.is/utgafur/frettasafn/verdlag/visitala-neysluverds-i-juni-2026/",
+      tag: "Efnahagur"
+    },
     {
       date: "2026-06-25",
       title: "Gallup: 52% styðja að hefja aðildarviðræður á ný",
