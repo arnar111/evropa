@@ -14,7 +14,7 @@ export default function Sources() {
   return (
     <Section
       id="heimildir"
-      num="11"
+      num="12"
       kicker={`${DATA.sources.length} færslur · hver tala á sér slóð`}
       title="Heimildaskrá"
       lead="Allar heimildir greiningarinnar, flokkaðar eftir rannsóknarsviðum og leitarbærar. Mikilvægustu tölulegu fullyrðingarnar voru að auki sannreyndar af óháðum yfirferðaraðilum — sjá aðferðafræði neðst."

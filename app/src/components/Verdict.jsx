@@ -6,7 +6,7 @@ export default function Verdict() {
   const [open, setOpen] = useState(0)
   return (
     <>
-      <Section id="mat" num="08" kicker="Niðurstaðan" title="Matið: já eða nei?" tone="dark"
+      <Section id="mat" num="09" kicker="Niðurstaðan" title="Matið: já eða nei?" tone="dark"
         lead={VERDICT.intro}>
         <p className="font-display text-3xl font-bold text-gold md:text-4xl">„{VERDICT.headline}“</p>
         <div className="mt-7 space-y-2">
@@ -33,7 +33,7 @@ export default function Verdict() {
         </div>
       </Section>
 
-      <Section id="timalina" num="09" kicker="Vegferðin" title="Raunhæf tímalína"
+      <Section id="timalina" num="10" kicker="Vegferðin" title="Raunhæf tímalína"
         lead="Frá þjóðaratkvæðagreiðslu til evru gætu liðið um tíu ár — og hvert skref getur stöðvað ferlið.">
         <ol className="relative ml-3 border-l-2 border-navy/20">
           {TIMELINE.map((t, i) => (

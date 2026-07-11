@@ -7,6 +7,7 @@ import Derogations from './components/Derogations.jsx'
 import Quotes from './components/Quotes.jsx'
 import Compare from './components/Compare.jsx'
 import Calculator from './components/Calculator.jsx'
+import Beyond from './components/Beyond.jsx'
 import Verdict from './components/Verdict.jsx'
 import News from './components/News.jsx'
 import Sources from './components/Sources.jsx'
@@ -25,6 +26,7 @@ export default function App() {
         <Quotes />
         <div className="border-y border-hairline bg-paper-2/50"><Compare /></div>
         <Calculator />
+        <div className="border-y border-hairline bg-paper-2/50"><Beyond /></div>
         <Verdict />
         <News />
         <div className="border-t border-hairline bg-paper-2/50"><Sources /></div>

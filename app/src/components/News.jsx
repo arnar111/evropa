@@ -20,7 +20,7 @@ export default function News() {
   return (
     <Section
       id="frettir"
-      num="10"
+      num="11"
       kicker={news.updated ? `Uppfært sjálfvirkt · síðast ${fmtDate(news.updated)}` : 'Fréttavakt'}
       title="Fréttavaktin"
       lead="Nýjustu fréttir af Evrópumálunum — kannanir, efnahagstölur og vendingar í aðdraganda atkvæðagreiðslunnar. Þessi hluti uppfærist sjálfkrafa á hverjum degi."

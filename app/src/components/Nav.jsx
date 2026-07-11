@@ -8,6 +8,7 @@ const LINKS = [
   ['raddir', 'Raddirnar'],
   ['breytist', 'Hvað breytist?'],
   ['reiknivel', 'Reiknivél'],
+  ['handan', 'Gildin'],
   ['mat', 'Matið'],
   ['frettir', 'Fréttavakt'],
   ['heimildir', 'Heimildir'],
