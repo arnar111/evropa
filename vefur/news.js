@@ -1,8 +1,32 @@
 // Fréttavakt — þessi skrá er uppfærð sjálfvirkt á hverjum degi.
 // Sniðið: window.__NEWS__ = { updated: "ÁÁÁÁ-MM-DD", items: [{date, title, summary, source, url, tag}] }
 window.__NEWS__ = {
-  updated: "2026-07-11",
+  updated: "2026-07-27",
   items: [
+    {
+      date: "2026-07-23",
+      title: "ECB heldur vöxtum óbreyttum — innlánsvextir áfram 2,25%",
+      summary: "Bankaráð Seðlabanka Evrópu ákvað að halda meginvöxtum óbreyttum eftir hækkunina í júní; vaxtamunur við Ísland helst um 5,5 prósentustig þar sem meginvextir Seðlabanka Íslands eru 7,75%. Næsta vaxtaákvörðun Seðlabanka Íslands er 19. ágúst.",
+      source: "ECB",
+      url: "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260723~29f24d99bc.en.html",
+      tag: "Efnahagur"
+    },
+    {
+      date: "2026-07-23",
+      title: "Verðbólga mælist 5,3% í júlí",
+      summary: "Vísitala neysluverðs hækkaði um 0,36% milli mánaða og ársverðbólga mældist 5,3%, 0,1 prósentustigi meiri en í júní, samkvæmt Hagstofunni. Sumarútsölur höfðu temprandi áhrif á mælinguna.",
+      source: "Vísir / Hagstofa Íslands",
+      url: "https://www.visir.is/g/20262912721d/verd-bolga-eykst-enn",
+      tag: "Efnahagur"
+    },
+    {
+      date: "2026-07-21",
+      title: "Utankjörfundaratkvæðagreiðsla erlendis hefst 27. júlí",
+      summary: "Kosning utan kjörfundar erlendis vegna þjóðaratkvæðagreiðslunnar hófst 27. júlí í sendiráðum, aðalræðisskrifstofum og hjá kjörræðismönnum. Aðalkjördagur er 29. ágúst 2026.",
+      source: "Stjórnarráðið",
+      url: "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/07/21/Utankjorfundaratkvaedagreidsla-erlendis-vegna-komandi-thjodaratkvaedagreidslu-um-adildarvidraedur-vid-ESB",
+      tag: "Pólitík"
+    },
     {
       date: "2026-07-09",
       title: "Holland: sameiginleg fiskveiðistefna ESB ófrávíkjanleg í viðræðum",
@@ -20,14 +44,6 @@ window.__NEWS__ = {
       tag: "Landbúnaður"
     },
     {
-      date: "2026-06-26",
-      title: "Verðbólga mælist 5,2% í júní",
-      summary: "Vísitala neysluverðs hækkaði um 0,94% milli mánaða og ársverðbólga mældist 5,2% í júní samkvæmt Hagstofunni; flugfargjöld til útlanda hækkuðu um 20,1%.",
-      source: "Hagstofa Íslands",
-      url: "https://hagstofa.is/utgafur/frettasafn/verdlag/visitala-neysluverds-i-juni-2026/",
-      tag: "Efnahagur"
-    },
-    {
       date: "2026-06-25",
       title: "Gallup: 52% styðja að hefja aðildarviðræður á ný",
       summary: "Könnun Gallup 12.–24. júní sýnir 52% stuðning við að hefja viðræður gegn 48% andstöðu — þjóðin er nánast klofin í tvennt tveimur mánuðum fyrir atkvæðagreiðsluna.",
@@ -42,14 +58,6 @@ window.__NEWS__ = {
       source: "DV / Maskína",
       url: "https://www.dv.is/frettir/2026/6/13/ny-konnun-meirihluti-aetlar-ad-segja-ja/",
       tag: "Kannanir"
-    },
-    {
-      date: "2026-06-11",
-      title: "ECB hækkar vexti í fyrsta sinn síðan 2023 — innlánsvextir í 2,25%",
-      summary: "Vaxtamunur Íslands og evrusvæðisins er nú 5,5 prósentustig: meginvextir Seðlabanka Íslands eru 7,75% eftir tvær hækkanir á árinu.",
-      source: "ECB",
-      url: "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html",
-      tag: "Efnahagur"
     },
     {
       date: "2026-06-04",
