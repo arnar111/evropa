@@ -1,8 +1,24 @@
 // Fréttavakt — þessi skrá er uppfærð sjálfvirkt á hverjum degi.
 // Sniðið: window.__NEWS__ = { updated: "ÁÁÁÁ-MM-DD", items: [{date, title, summary, source, url, tag}] }
 window.__NEWS__ = {
-  updated: "2026-07-27",
+  updated: "2026-07-29",
   items: [
+    {
+      date: "2026-07-28",
+      title: "Óvissa sögð ríkja um lagalegar afleiðingar atkvæðagreiðslunnar",
+      summary: "Bent er á að óljóst sé hvað gerist fari svo að „nei“ verði ofan á — hvort ríkisstjórnin dragi aðildarumsóknina frá 2009 formlega til baka eða láti hana liggja óhreyfða. Kynningarefni landskjörstjórnar, unnið af Lagastofnun Háskóla Íslands, á að veita hlutlausar grunnupplýsingar um framkvæmd og afleiðingar.",
+      source: "mbl.is",
+      url: "https://www.mbl.is/frettir/innlent/2026/07/28/ovissa_um_afleidingar_atkvaeda/",
+      tag: "Pólitík"
+    },
+    {
+      date: "2026-07-27",
+      title: "Utankjörfundaratkvæðagreiðsla innanlands hafin fyrir 29. ágúst",
+      summary: "Atkvæðagreiðsla utan kjörfundar hófst hjá sýslumönnum um land allt mánudaginn 27. júlí, um mánuði fyrir kjördag. Kjörskrá vegna þjóðaratkvæðagreiðslunnar var birt föstudaginn 24. júlí.",
+      source: "Víkurfréttir",
+      url: "https://www.vf.is/frettir/thjodaratkvaedagreidsla-i-reykjanesbae-utankjorfundaratkvaedagreidsla-hefst-27-juli",
+      tag: "Pólitík"
+    },
     {
       date: "2026-07-23",
       title: "ECB heldur vöxtum óbreyttum — innlánsvextir áfram 2,25%",
@@ -18,14 +34,6 @@ window.__NEWS__ = {
       source: "Vísir / Hagstofa Íslands",
       url: "https://www.visir.is/g/20262912721d/verd-bolga-eykst-enn",
       tag: "Efnahagur"
-    },
-    {
-      date: "2026-07-21",
-      title: "Utankjörfundaratkvæðagreiðsla erlendis hefst 27. júlí",
-      summary: "Kosning utan kjörfundar erlendis vegna þjóðaratkvæðagreiðslunnar hófst 27. júlí í sendiráðum, aðalræðisskrifstofum og hjá kjörræðismönnum. Aðalkjördagur er 29. ágúst 2026.",
-      source: "Stjórnarráðið",
-      url: "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/07/21/Utankjorfundaratkvaedagreidsla-erlendis-vegna-komandi-thjodaratkvaedagreidslu-um-adildarvidraedur-vid-ESB",
-      tag: "Pólitík"
     },
     {
       date: "2026-07-09",
@@ -74,14 +82,6 @@ window.__NEWS__ = {
       source: "Alþingi / Heimildin",
       url: "https://heimildin.is/grein/26687/thjodaratkvaedi-um-esb-samthykkt-a-althingi/",
       tag: "Pólitík"
-    },
-    {
-      date: "2026-05-20",
-      title: "Mann-skýrslan: kostnaður krónunnar líklega meiri en ábatinn",
-      summary: "Alþjóðlegur sérfræðihópur undir forystu Catherine Mann skilar úttekt á gjaldmiðlamálum: gengissveiflur magna fremur en milda hagsveiflur.",
-      source: "Fjármálaráðuneytið",
-      url: "https://www.stjornarradid.is/",
-      tag: "Efnahagur"
     }
   ]
 };
